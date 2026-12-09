@@ -25,3 +25,10 @@ results_clean/
 results_clean_full/
 results_extra/
 results_final/
+results_unified/
+results_unified_quick/
+results_v2/
+results_v2_er/
+results_v2_hier/
+results_reviewer/
+*.zip
