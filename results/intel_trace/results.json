@@ -1,0 +1,1152 @@
+{
+ "metadata": {
+  "bucket_s": 120,
+  "timeout_buckets": 2,
+  "steps": 25706,
+  "M0": 54,
+  "link_density_expected": 0.12515913064303738,
+  "seeds": 5,
+  "block": 200,
+  "lam": 0.002,
+  "beta": 0.2,
+  "calibration_days": [
+   0.5,
+   6.5
+  ],
+  "validation_days": [
+   6.5,
+   9.5
+  ],
+  "blocks_exclude_real_events": true,
+  "n_cal_blocks": 90,
+  "n_val_blocks": 45,
+  "runtime_min": 4.259913424650828
+ },
+ "present_per_day": [
+  49.44305555555555,
+  52.1625,
+  51.8,
+  50.94444444444444,
+  51.209722222222226,
+  51.201388888888886,
+  51.06805555555555,
+  51.69444444444444,
+  51.701388888888886,
+  51.733333333333334,
+  51.69027777777778,
+  19.725,
+  29.27777777777778,
+  48.52638888888889,
+  48.5625,
+  48.4,
+  31.925,
+  22.843055555555555,
+  47.13055555555555,
+  38.956944444444446,
+  46.46527777777778,
+  46.625,
+  44.72083333333333,
+  37.548611111111114,
+  44.75694444444444,
+  39.57222222222222,
+  34.08611111111111,
+  31.238888888888887,
+  33.923611111111114,
+  37.30138888888889,
+  28.944444444444443,
+  25.48472222222222,
+  20.545833333333334,
+  19.27638888888889,
+  0.3902777777777778,
+  0.009881422924901186
+ ],
+ "validation": {
+  "200": {
+   "CUSUM-T1": {
+    "alarms": 3,
+    "active_steps": 8100,
+    "arl0": 2700.0,
+    "arl0_ci_garwood": [
+     923.8904657771843,
+     13092.556946140025
+    ],
+    "arl0_ci_boot": [
+     1157.142857142857,
+     null
+    ]
+   },
+   "OR(T1,T3) @a/2": {
+    "alarms": 12,
+    "active_steps": 8100,
+    "arl0": 675.0,
+    "arl0_ci_garwood": [
+     386.4211595346155,
+     1306.3304383823852
+    ],
+    "arl0_ci_boot": [
+     352.17391304347825,
+     2700.0
+    ]
+   },
+   "Tri-track @a/3": {
+    "alarms": 25,
+    "active_steps": 8100,
+    "arl0": 324.0,
+    "arl0_ci_garwood": [
+     219.48286116302558,
+     500.65883464336537
+    ],
+    "arl0_ci_boot": [
+     213.1578947368421,
+     623.0769230769231
+    ]
+   },
+   "Concat-z(T1+T3)": {
+    "alarms": 15,
+    "active_steps": 8100,
+    "arl0": 540.0,
+    "arl0_ci_garwood": [
+     327.4021156431884,
+     964.8156584924835
+    ],
+    "arl0_ci_boot": [
+     300.0,
+     1620.0
+    ]
+   },
+   "MEWMA": {
+    "alarms": 38,
+    "active_steps": 8100,
+    "arl0": 213.1578947368421,
+    "arl0_ci_garwood": [
+     155.29745823766217,
+     301.21532972079564
+    ],
+    "arl0_ci_boot": [
+     149.93058769088424,
+     368.1818181818182
+    ]
+   },
+   "Hybrid": {
+    "alarms": 30,
+    "active_steps": 8100,
+    "arl0": 270.0,
+    "arl0_ci_garwood": [
+     189.13361800656196,
+     400.18034751996237
+    ],
+    "arl0_ci_boot": [
+     176.08695652173913,
+     506.25
+    ]
+   }
+  },
+  "1000": {
+   "CUSUM-T1": {
+    "alarms": 0,
+    "active_steps": 8100,
+    "arl0": null,
+    "arl0_ci_garwood": [
+     2195.7887485227166,
+     null
+    ],
+    "arl0_ci_boot": [
+     null,
+     null
+    ],
+    "arl0_censored": true,
+    "arl0_lower_bound_garwood": 2195.7887485227166
+   },
+   "OR(T1,T3) @a/2": {
+    "alarms": 1,
+    "active_steps": 8100,
+    "arl0": 8100.0,
+    "arl0_ci_garwood": [
+     1453.7900995553557,
+     319932.91066217836
+    ],
+    "arl0_ci_boot": [
+     2700.0,
+     null
+    ]
+   },
+   "Tri-track @a/3": {
+    "alarms": 4,
+    "active_steps": 8100,
+    "arl0": 2025.0,
+    "arl0_ci_garwood": [
+     790.8929226432462,
+     7432.11060376086
+    ],
+    "arl0_ci_boot": [
+     1012.5,
+     8100.0
+    ]
+   },
+   "Concat-z(T1+T3)": {
+    "alarms": 3,
+    "active_steps": 8100,
+    "arl0": 2700.0,
+    "arl0_ci_garwood": [
+     923.8904657771843,
+     13092.556946140025
+    ],
+    "arl0_ci_boot": [
+     1012.5,
+     null
+    ]
+   },
+   "MEWMA": {
+    "alarms": 3,
+    "active_steps": 8100,
+    "arl0": 2700.0,
+    "arl0_ci_garwood": [
+     923.8904657771843,
+     13092.556946140025
+    ],
+    "arl0_ci_boot": [
+     1350.0,
+     null
+    ]
+   },
+   "Hybrid": {
+    "alarms": 4,
+    "active_steps": 8100,
+    "arl0": 2025.0,
+    "arl0_ci_garwood": [
+     790.8929226432462,
+     7432.11060376086
+    ],
+    "arl0_ci_boot": [
+     900.0,
+     null
+    ]
+   }
+  }
+ },
+ "injected": {
+  "node_crash": {
+   "200": {
+    "CUSUM-T1": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.0,
+     "mean_delay_censored_ci95": [
+      0.0,
+      0.0
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.0,
+     "median_delay_censored": 0.0,
+     "mean_delay_censored_h40": 0.0,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 9,
+     "pre_change_far": 0.000625
+    },
+    "OR(T1,T3) @a/2": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 1.0125,
+     "mean_delay_censored_ci95": [
+      0.9125,
+      1.1628124999999985
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 1.0125,
+     "median_delay_censored": 1.0,
+     "mean_delay_censored_h40": 1.0125,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 37,
+     "pre_change_far": 0.0025694444444444445
+    },
+    "Tri-track @a/3": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 5.75,
+     "mean_delay_censored_ci95": [
+      3.8875,
+      8.900624999999996
+     ],
+     "miss_rate": 0.012499999999999956,
+     "cond_mean_delay": 4.556962025316456,
+     "median_delay_censored": 5.0,
+     "mean_delay_censored_h40": 4.95,
+     "miss_rate_h40": 0.025000000000000022,
+     "pre_change_false_alarms": 52,
+     "pre_change_far": 0.003611111111111111
+    },
+    "Concat-z(T1+T3)": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.4875,
+     "mean_delay_censored_ci95": [
+      0.3375,
+      0.6875
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.4875,
+     "median_delay_censored": 0.0,
+     "mean_delay_censored_h40": 0.4875,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 41,
+     "pre_change_far": 0.0028472222222222223
+    },
+    "MEWMA": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 5.325,
+     "mean_delay_censored_ci95": [
+      4.8,
+      5.85
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 5.325,
+     "median_delay_censored": 5.0,
+     "mean_delay_censored_h40": 5.325,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 71,
+     "pre_change_far": 0.004930555555555555
+    },
+    "Hybrid": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 5.55,
+     "mean_delay_censored_ci95": [
+      5.0875,
+      6.025
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 5.55,
+     "median_delay_censored": 5.5,
+     "mean_delay_censored_h40": 5.55,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 43,
+     "pre_change_far": 0.0029861111111111113
+    }
+   },
+   "1000": {
+    "CUSUM-T1": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 94.9875,
+     "mean_delay_censored_ci95": [
+      90.95,
+      99.0
+     ],
+     "miss_rate": 0.9375,
+     "cond_mean_delay": 19.8,
+     "median_delay_censored": 100.0,
+     "mean_delay_censored_h40": 38.7375,
+     "miss_rate_h40": 0.9375,
+     "pre_change_false_alarms": 0,
+     "pre_change_far": 0.0
+    },
+    "OR(T1,T3) @a/2": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 84.9125,
+     "mean_delay_censored_ci95": [
+      77.72406249999999,
+      91.2003125
+     ],
+     "miss_rate": 0.775,
+     "cond_mean_delay": 32.94444444444444,
+     "median_delay_censored": 100.0,
+     "mean_delay_censored_h40": 36.4625,
+     "miss_rate_h40": 0.875,
+     "pre_change_false_alarms": 4,
+     "pre_change_far": 0.0002777777777777778
+    },
+    "Tri-track @a/3": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 78.9,
+     "mean_delay_censored_ci95": [
+      70.9375,
+      86.925625
+     ],
+     "miss_rate": 0.75,
+     "cond_mean_delay": 15.6,
+     "median_delay_censored": 100.0,
+     "mean_delay_censored_h40": 33.3625,
+     "miss_rate_h40": 0.7875,
+     "pre_change_false_alarms": 3,
+     "pre_change_far": 0.00020833333333333335
+    },
+    "Concat-z(T1+T3)": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.9,
+     "mean_delay_censored_ci95": [
+      0.825,
+      0.975
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.9,
+     "median_delay_censored": 1.0,
+     "mean_delay_censored_h40": 0.9,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 4,
+     "pre_change_far": 0.0002777777777777778
+    },
+    "MEWMA": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 8.325,
+     "mean_delay_censored_ci95": [
+      7.675,
+      8.925
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 8.325,
+     "median_delay_censored": 8.0,
+     "mean_delay_censored_h40": 8.325,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 13,
+     "pre_change_far": 0.0009027777777777777
+    },
+    "Hybrid": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 8.5125,
+     "mean_delay_censored_ci95": [
+      7.8625,
+      9.112812499999999
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 8.5125,
+     "median_delay_censored": 8.0,
+     "mean_delay_censored_h40": 8.5125,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 10,
+     "pre_change_far": 0.0006944444444444445
+    }
+   }
+  },
+  "link_degradation": {
+   "200": {
+    "CUSUM-T1": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 52.55,
+     "mean_delay_censored_ci95": [
+      42.2490625,
+      62.97687499999999
+     ],
+     "miss_rate": 0.48750000000000004,
+     "cond_mean_delay": 7.414634146341464,
+     "median_delay_censored": 42.0,
+     "mean_delay_censored_h40": 23.225,
+     "miss_rate_h40": 0.5375,
+     "pre_change_false_alarms": 9,
+     "pre_change_far": 0.000625
+    },
+    "OR(T1,T3) @a/2": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.2375,
+     "mean_delay_censored_ci95": [
+      0.1,
+      0.425
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.2375,
+     "median_delay_censored": 0.0,
+     "mean_delay_censored_h40": 0.2375,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 37,
+     "pre_change_far": 0.0025694444444444445
+    },
+    "Tri-track @a/3": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.9,
+     "mean_delay_censored_ci95": [
+      0.225,
+      2.1125
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.9,
+     "median_delay_censored": 0.0,
+     "mean_delay_censored_h40": 0.9,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 52,
+     "pre_change_far": 0.003611111111111111
+    },
+    "Concat-z(T1+T3)": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.1125,
+     "mean_delay_censored_ci95": [
+      0.0125,
+      0.3
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.1125,
+     "median_delay_censored": 0.0,
+     "mean_delay_censored_h40": 0.1125,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 41,
+     "pre_change_far": 0.0028472222222222223
+    },
+    "MEWMA": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 9.4875,
+     "mean_delay_censored_ci95": [
+      8.125,
+      10.912812499999998
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 9.4875,
+     "median_delay_censored": 7.5,
+     "mean_delay_censored_h40": 9.4875,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 71,
+     "pre_change_far": 0.004930555555555555
+    },
+    "Hybrid": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.575,
+     "mean_delay_censored_ci95": [
+      0.45,
+      0.7
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.575,
+     "median_delay_censored": 1.0,
+     "mean_delay_censored_h40": 0.575,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 43,
+     "pre_change_far": 0.0029861111111111113
+    }
+   },
+   "1000": {
+    "CUSUM-T1": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 100.0,
+     "mean_delay_censored_ci95": [
+      100.0,
+      100.0
+     ],
+     "miss_rate": 1.0,
+     "cond_mean_delay": null,
+     "median_delay_censored": 100.0,
+     "mean_delay_censored_h40": 40.0,
+     "miss_rate_h40": 1.0,
+     "pre_change_false_alarms": 0,
+     "pre_change_far": 0.0
+    },
+    "OR(T1,T3) @a/2": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.525,
+     "mean_delay_censored_ci95": [
+      0.4,
+      0.65
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.525,
+     "median_delay_censored": 0.0,
+     "mean_delay_censored_h40": 0.525,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 4,
+     "pre_change_far": 0.0002777777777777778
+    },
+    "Tri-track @a/3": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.575,
+     "mean_delay_censored_ci95": [
+      0.45,
+      0.7
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.575,
+     "median_delay_censored": 1.0,
+     "mean_delay_censored_h40": 0.575,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 3,
+     "pre_change_far": 0.00020833333333333335
+    },
+    "Concat-z(T1+T3)": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.25,
+     "mean_delay_censored_ci95": [
+      0.1621875,
+      0.35
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.25,
+     "median_delay_censored": 0.0,
+     "mean_delay_censored_h40": 0.25,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 4,
+     "pre_change_far": 0.0002777777777777778
+    },
+    "MEWMA": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 15.025,
+     "mean_delay_censored_ci95": [
+      13.3496875,
+      16.775
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 15.025,
+     "median_delay_censored": 13.5,
+     "mean_delay_censored_h40": 15.0,
+     "miss_rate_h40": 0.012499999999999956,
+     "pre_change_false_alarms": 13,
+     "pre_change_far": 0.0009027777777777777
+    },
+    "Hybrid": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.6875,
+     "mean_delay_censored_ci95": [
+      0.5625,
+      0.825
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.6875,
+     "median_delay_censored": 1.0,
+     "mean_delay_censored_h40": 0.6875,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 10,
+     "pre_change_far": 0.0006944444444444445
+    }
+   }
+  },
+  "partition": {
+   "200": {
+    "CUSUM-T1": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 1.2,
+     "mean_delay_censored_ci95": [
+      0.475,
+      2.55
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 1.2,
+     "median_delay_censored": 0.0,
+     "mean_delay_censored_h40": 1.1375,
+     "miss_rate_h40": 0.012499999999999956,
+     "pre_change_false_alarms": 9,
+     "pre_change_far": 0.000625
+    },
+    "OR(T1,T3) @a/2": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.075,
+     "mean_delay_censored_ci95": [
+      0.0,
+      0.225
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.075,
+     "median_delay_censored": 0.0,
+     "mean_delay_censored_h40": 0.075,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 37,
+     "pre_change_far": 0.0025694444444444445
+    },
+    "Tri-track @a/3": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.35,
+     "mean_delay_censored_ci95": [
+      0.0125,
+      0.825
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.35,
+     "median_delay_censored": 0.0,
+     "mean_delay_censored_h40": 0.35,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 52,
+     "pre_change_far": 0.003611111111111111
+    },
+    "Concat-z(T1+T3)": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.075,
+     "mean_delay_censored_ci95": [
+      0.0,
+      0.225
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.075,
+     "median_delay_censored": 0.0,
+     "mean_delay_censored_h40": 0.075,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 41,
+     "pre_change_far": 0.0028472222222222223
+    },
+    "MEWMA": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 5.1125,
+     "mean_delay_censored_ci95": [
+      4.5,
+      5.737812499999998
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 5.1125,
+     "median_delay_censored": 5.0,
+     "mean_delay_censored_h40": 5.1125,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 71,
+     "pre_change_far": 0.004930555555555555
+    },
+    "Hybrid": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.05,
+     "mean_delay_censored_ci95": [
+      0.0125,
+      0.1
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.05,
+     "median_delay_censored": 0.0,
+     "mean_delay_censored_h40": 0.05,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 43,
+     "pre_change_far": 0.0029861111111111113
+    }
+   },
+   "1000": {
+    "CUSUM-T1": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 100.0,
+     "mean_delay_censored_ci95": [
+      100.0,
+      100.0
+     ],
+     "miss_rate": 1.0,
+     "cond_mean_delay": null,
+     "median_delay_censored": 100.0,
+     "mean_delay_censored_h40": 40.0,
+     "miss_rate_h40": 1.0,
+     "pre_change_false_alarms": 0,
+     "pre_change_far": 0.0
+    },
+    "OR(T1,T3) @a/2": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.0375,
+     "mean_delay_censored_ci95": [
+      0.0,
+      0.0875
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.0375,
+     "median_delay_censored": 0.0,
+     "mean_delay_censored_h40": 0.0375,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 4,
+     "pre_change_far": 0.0002777777777777778
+    },
+    "Tri-track @a/3": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.05,
+     "mean_delay_censored_ci95": [
+      0.0125,
+      0.1
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.05,
+     "median_delay_censored": 0.0,
+     "mean_delay_censored_h40": 0.05,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 3,
+     "pre_change_far": 0.00020833333333333335
+    },
+    "Concat-z(T1+T3)": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.025,
+     "mean_delay_censored_ci95": [
+      0.0,
+      0.0625
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.025,
+     "median_delay_censored": 0.0,
+     "mean_delay_censored_h40": 0.025,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 4,
+     "pre_change_far": 0.0002777777777777778
+    },
+    "MEWMA": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 7.6,
+     "mean_delay_censored_ci95": [
+      6.8875,
+      8.3125
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 7.6,
+     "median_delay_censored": 7.0,
+     "mean_delay_censored_h40": 7.6,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 13,
+     "pre_change_far": 0.0009027777777777777
+    },
+    "Hybrid": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 0.075,
+     "mean_delay_censored_ci95": [
+      0.025,
+      0.1375
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 0.075,
+     "median_delay_censored": 0.0,
+     "mean_delay_censored_h40": 0.075,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 10,
+     "pre_change_far": 0.0006944444444444445
+    }
+   }
+  },
+  "telemetry_drift": {
+   "200": {
+    "CUSUM-T1": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 4.65,
+     "mean_delay_censored_ci95": [
+      4.4,
+      4.875
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 4.65,
+     "median_delay_censored": 5.0,
+     "mean_delay_censored_h40": 4.65,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 9,
+     "pre_change_far": 0.000625
+    },
+    "OR(T1,T3) @a/2": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 7.975,
+     "mean_delay_censored_ci95": [
+      7.6621875,
+      8.25
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 7.975,
+     "median_delay_censored": 8.0,
+     "mean_delay_censored_h40": 7.975,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 37,
+     "pre_change_far": 0.0025694444444444445
+    },
+    "Tri-track @a/3": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 12.45,
+     "mean_delay_censored_ci95": [
+      11.95,
+      12.8625
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 12.45,
+     "median_delay_censored": 13.0,
+     "mean_delay_censored_h40": 12.45,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 52,
+     "pre_change_far": 0.003611111111111111
+    },
+    "Concat-z(T1+T3)": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 52.9875,
+     "mean_delay_censored_ci95": [
+      46.04875,
+      60.201249999999995
+     ],
+     "miss_rate": 0.3125,
+     "cond_mean_delay": 31.618181818181817,
+     "median_delay_censored": 36.0,
+     "mean_delay_censored_h40": 33.3875,
+     "miss_rate_h40": 0.4,
+     "pre_change_false_alarms": 41,
+     "pre_change_far": 0.0028472222222222223
+    },
+    "MEWMA": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 6.2375,
+     "mean_delay_censored_ci95": [
+      5.9,
+      6.5625
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 6.2375,
+     "median_delay_censored": 7.0,
+     "mean_delay_censored_h40": 6.2375,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 71,
+     "pre_change_far": 0.004930555555555555
+    },
+    "Hybrid": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 6.6625,
+     "mean_delay_censored_ci95": [
+      6.3375,
+      6.9875
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 6.6625,
+     "median_delay_censored": 7.0,
+     "mean_delay_censored_h40": 6.6625,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 43,
+     "pre_change_far": 0.0029861111111111113
+    }
+   },
+   "1000": {
+    "CUSUM-T1": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 21.6875,
+     "mean_delay_censored_ci95": [
+      21.3375,
+      22.0375
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 21.6875,
+     "median_delay_censored": 22.5,
+     "mean_delay_censored_h40": 21.6875,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 0,
+     "pre_change_far": 0.0
+    },
+    "OR(T1,T3) @a/2": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 31.3875,
+     "mean_delay_censored_ci95": [
+      30.9125,
+      31.85
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 31.3875,
+     "median_delay_censored": 32.5,
+     "mean_delay_censored_h40": 31.3875,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 4,
+     "pre_change_far": 0.0002777777777777778
+    },
+    "Tri-track @a/3": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 31.525,
+     "mean_delay_censored_ci95": [
+      31.075,
+      31.9753125
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 31.525,
+     "median_delay_censored": 33.0,
+     "mean_delay_censored_h40": 31.525,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 3,
+     "pre_change_far": 0.00020833333333333335
+    },
+    "Concat-z(T1+T3)": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 79.25,
+     "mean_delay_censored_ci95": [
+      72.699375,
+      85.5875
+     ],
+     "miss_rate": 0.6875,
+     "cond_mean_delay": 33.6,
+     "median_delay_censored": 100.0,
+     "mean_delay_censored_h40": 37.85,
+     "miss_rate_h40": 0.7375,
+     "pre_change_false_alarms": 4,
+     "pre_change_far": 0.0002777777777777778
+    },
+    "MEWMA": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 8.0,
+     "mean_delay_censored_ci95": [
+      7.725,
+      8.25
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 8.0,
+     "median_delay_censored": 8.0,
+     "mean_delay_censored_h40": 8.0,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 13,
+     "pre_change_far": 0.0009027777777777777
+    },
+    "Hybrid": {
+     "n_episodes": 80,
+     "post_change_horizon": 100,
+     "mean_delay_censored": 8.0375,
+     "mean_delay_censored_ci95": [
+      7.7875,
+      8.275
+     ],
+     "miss_rate": 0.0,
+     "cond_mean_delay": 8.0375,
+     "median_delay_censored": 8.0,
+     "mean_delay_censored_h40": 8.0375,
+     "miss_rate_h40": 0.0,
+     "pre_change_false_alarms": 10,
+     "pre_change_far": 0.0006944444444444445
+    }
+   }
+  }
+ },
+ "real_events": {
+  "n_mote_losses_evaluated": 34,
+  "n_sensor_failure_onsets_evaluated": 51,
+  "window_steps": 30,
+  "methods": {
+   "200": {
+    "CUSUM-T1": {
+     "alarms_per_step": {
+      "nominal days 0.5-9.5": 0.004629629629629629,
+      "degraded days 16-32": 0.03888888888888889
+     },
+     "mote_loss_hit_within_1h": 0.6764705882352942,
+     "sensor_failure_hit_within_1h": 0.5294117647058824,
+     "chance_mote_loss_local": 0.5972694896127086,
+     "chance_sensor_failure_local": 0.4864961576345741
+    },
+    "OR(T1,T3) @a/2": {
+     "alarms_per_step": {
+      "nominal days 0.5-9.5": 0.002623456790123457,
+      "degraded days 16-32": 0.04921875
+     },
+     "mote_loss_hit_within_1h": 0.8529411764705882,
+     "sensor_failure_hit_within_1h": 0.47058823529411764,
+     "chance_mote_loss_local": 0.8156387684758639,
+     "chance_sensor_failure_local": 0.5015364075072022
+    },
+    "Tri-track @a/3": {
+     "alarms_per_step": {
+      "nominal days 0.5-9.5": 0.002932098765432099,
+      "degraded days 16-32": 0.047135416666666666
+     },
+     "mote_loss_hit_within_1h": 0.8235294117647058,
+     "sensor_failure_hit_within_1h": 0.45098039215686275,
+     "chance_mote_loss_local": 0.807267839395188,
+     "chance_sensor_failure_local": 0.44373094416256115
+    },
+    "Concat-z(T1+T3)": {
+     "alarms_per_step": {
+      "nominal days 0.5-9.5": 0.001851851851851852,
+      "degraded days 16-32": 0.054253472222222224
+     },
+     "mote_loss_hit_within_1h": 0.8529411764705882,
+     "sensor_failure_hit_within_1h": 0.5294117647058824,
+     "chance_mote_loss_local": 0.8323790053118013,
+     "chance_sensor_failure_local": 0.5414986012402042
+    },
+    "MEWMA": {
+     "alarms_per_step": {
+      "nominal days 0.5-9.5": 0.002623456790123457,
+      "degraded days 16-32": 0.029427083333333333
+     },
+     "mote_loss_hit_within_1h": 0.8529411764705882,
+     "sensor_failure_hit_within_1h": 0.5490196078431373,
+     "chance_mote_loss_local": 0.8090787815956245,
+     "chance_sensor_failure_local": 0.5621828378855147
+    },
+    "Hybrid": {
+     "alarms_per_step": {
+      "nominal days 0.5-9.5": 0.0033950617283950617,
+      "degraded days 16-32": 0.04522569444444444
+     },
+     "mote_loss_hit_within_1h": 0.8529411764705882,
+     "sensor_failure_hit_within_1h": 0.6078431372549019,
+     "chance_mote_loss_local": 0.8199948120028575,
+     "chance_sensor_failure_local": 0.6219923887500506
+    }
+   },
+   "1000": {
+    "CUSUM-T1": {
+     "alarms_per_step": {
+      "nominal days 0.5-9.5": 0.0006172839506172839,
+      "degraded days 16-32": 0.0010416666666666667
+     },
+     "mote_loss_hit_within_1h": 0.058823529411764705,
+     "sensor_failure_hit_within_1h": 0.0392156862745098,
+     "chance_mote_loss_local": 0.02623313327632318,
+     "chance_sensor_failure_local": 0.010387426737354495
+    },
+    "OR(T1,T3) @a/2": {
+     "alarms_per_step": {
+      "nominal days 0.5-9.5": 0.00030864197530864197,
+      "degraded days 16-32": 0.0390625
+     },
+     "mote_loss_hit_within_1h": 0.7647058823529411,
+     "sensor_failure_hit_within_1h": 0.35294117647058826,
+     "chance_mote_loss_local": 0.7683780212415773,
+     "chance_sensor_failure_local": 0.3068513591745888
+    },
+    "Tri-track @a/3": {
+     "alarms_per_step": {
+      "nominal days 0.5-9.5": 0.00030864197530864197,
+      "degraded days 16-32": 0.03871527777777778
+     },
+     "mote_loss_hit_within_1h": 0.7941176470588235,
+     "sensor_failure_hit_within_1h": 0.3333333333333333,
+     "chance_mote_loss_local": 0.7643164515842295,
+     "chance_sensor_failure_local": 0.30517652257328154
+    },
+    "Concat-z(T1+T3)": {
+     "alarms_per_step": {
+      "nominal days 0.5-9.5": 0.00030864197530864197,
+      "degraded days 16-32": 0.046788194444444445
+     },
+     "mote_loss_hit_within_1h": 0.8529411764705882,
+     "sensor_failure_hit_within_1h": 0.4117647058823529,
+     "chance_mote_loss_local": 0.7983197809630027,
+     "chance_sensor_failure_local": 0.438533756090024
+    },
+    "MEWMA": {
+     "alarms_per_step": {
+      "nominal days 0.5-9.5": 0.000925925925925926,
+      "degraded days 16-32": 0.018836805555555555
+     },
+     "mote_loss_hit_within_1h": 0.7941176470588235,
+     "sensor_failure_hit_within_1h": 0.4117647058823529,
+     "chance_mote_loss_local": 0.68740510166293,
+     "chance_sensor_failure_local": 0.3842786893558419
+    },
+    "Hybrid": {
+     "alarms_per_step": {
+      "nominal days 0.5-9.5": 0.0006172839506172839,
+      "degraded days 16-32": 0.04140625
+     },
+     "mote_loss_hit_within_1h": 0.7941176470588235,
+     "sensor_failure_hit_within_1h": 0.45098039215686275,
+     "chance_mote_loss_local": 0.8018402780138734,
+     "chance_sensor_failure_local": 0.49940439898008737
+    }
+   }
+  }
+ }
+}

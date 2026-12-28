@@ -32,3 +32,12 @@ results_v2_er/
 results_v2_hier/
 results_reviewer/
 *.zip
+
+# Revision experiment caches and quick runs
+cache/
+results_revision_quick/
+cache_extra/
+results_quick/
+cache_quick/
+intel_raw/
+flocklab_zips/

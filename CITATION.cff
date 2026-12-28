@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article."
+title: "Tri-Track: Two-Channel Structural Change Detection and Fault-Class Triage for Fault Management in Non-Stationary Fog-Cloud-Edge Networks"
+authors:
+  - family-names: Aydi
+    given-names: Mohsen
+    affiliation: "LARIA, UR22ES01, ENSI, Université de la Manouba"
+  - family-names: Nouri
+    given-names: Houssem Eddine
+    affiliation: "LARIA, UR22ES01, ENSI, Université de la Manouba"
+  - family-names: Belkahla Driss
+    given-names: Olfa
+    affiliation: "LARIA, UR22ES01, ENSI, Université de la Manouba"
+license: MIT
+repository-code: "https://github.com/AydiMohsen/tri-track-fog-regime-detection"
+version: "3.0"

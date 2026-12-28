@@ -1,0 +1,335 @@
+{
+ "time_origin": "2004-02-28 00:00:00 (dataset local time as written in data.txt)",
+ "step_seconds": 120,
+ "presence_rule": "mote present at step t if it reported in bucket t or in one of the previous 1 bucket(s)",
+ "telemetry_rule": "median of the bucket's readings, last value carried while present; cpu <- (temperature-15)/25, mem <- humidity/100, battery <- (voltage-2.0)/0.8, clipped to [0,1]; fixed physical ranges, no statistic estimated from the data",
+ "link_rule": "connectivity.txt gives directional delivery probabilities p(s->r) averaged over the whole deployment; undirected probability = (p(s->r)+p(r->s))/2 when both exist, the existing one when only one exists, 0 otherwise; self-links ignored. At each step, a link between two present motes is drawn independently with that probability (one draw per seed and step).",
+ "prospective_limitation": "the aggregate connectivity file covers the whole deployment, so link probabilities use information that a prospective monitor would not have",
+ "link_probability_summary": {
+  "mean": 0.12515913064303738,
+  "share_zero": 0.0992313067784766
+ },
+ "splits": {
+  "calibration": {
+   "days": [
+    0.5,
+    6.5
+   ],
+   "block_steps": 200,
+   "overlap": false,
+   "link_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "blocks": [
+    {
+     "start_step": 360,
+     "end_step": 560,
+     "kept": false
+    },
+    {
+     "start_step": 560,
+     "end_step": 760,
+     "kept": true
+    },
+    {
+     "start_step": 760,
+     "end_step": 960,
+     "kept": true
+    },
+    {
+     "start_step": 960,
+     "end_step": 1160,
+     "kept": true
+    },
+    {
+     "start_step": 1160,
+     "end_step": 1360,
+     "kept": true
+    },
+    {
+     "start_step": 1360,
+     "end_step": 1560,
+     "kept": true
+    },
+    {
+     "start_step": 1560,
+     "end_step": 1760,
+     "kept": true
+    },
+    {
+     "start_step": 1760,
+     "end_step": 1960,
+     "kept": true
+    },
+    {
+     "start_step": 1960,
+     "end_step": 2160,
+     "kept": true
+    },
+    {
+     "start_step": 2160,
+     "end_step": 2360,
+     "kept": true
+    },
+    {
+     "start_step": 2360,
+     "end_step": 2560,
+     "kept": false
+    },
+    {
+     "start_step": 2560,
+     "end_step": 2760,
+     "kept": true
+    },
+    {
+     "start_step": 2760,
+     "end_step": 2960,
+     "kept": true
+    },
+    {
+     "start_step": 2960,
+     "end_step": 3160,
+     "kept": true
+    },
+    {
+     "start_step": 3160,
+     "end_step": 3360,
+     "kept": true
+    },
+    {
+     "start_step": 3360,
+     "end_step": 3560,
+     "kept": false
+    },
+    {
+     "start_step": 3560,
+     "end_step": 3760,
+     "kept": true
+    },
+    {
+     "start_step": 3760,
+     "end_step": 3960,
+     "kept": true
+    },
+    {
+     "start_step": 3960,
+     "end_step": 4160,
+     "kept": true
+    },
+    {
+     "start_step": 4160,
+     "end_step": 4360,
+     "kept": true
+    },
+    {
+     "start_step": 4360,
+     "end_step": 4560,
+     "kept": true
+    }
+   ]
+  },
+  "validation_arl0": {
+   "days": [
+    6.5,
+    9.5
+   ],
+   "block_steps": 200,
+   "overlap": false,
+   "link_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104
+   ],
+   "blocks": [
+    {
+     "start_step": 4680,
+     "end_step": 4880,
+     "kept": true
+    },
+    {
+     "start_step": 4880,
+     "end_step": 5080,
+     "kept": true
+    },
+    {
+     "start_step": 5080,
+     "end_step": 5280,
+     "kept": true
+    },
+    {
+     "start_step": 5280,
+     "end_step": 5480,
+     "kept": true
+    },
+    {
+     "start_step": 5480,
+     "end_step": 5680,
+     "kept": true
+    },
+    {
+     "start_step": 5680,
+     "end_step": 5880,
+     "kept": false
+    },
+    {
+     "start_step": 5880,
+     "end_step": 6080,
+     "kept": true
+    },
+    {
+     "start_step": 6080,
+     "end_step": 6280,
+     "kept": true
+    },
+    {
+     "start_step": 6280,
+     "end_step": 6480,
+     "kept": true
+    },
+    {
+     "start_step": 6480,
+     "end_step": 6680,
+     "kept": true
+    }
+   ]
+  },
+  "injected_faults": {
+   "days": [
+    6.5,
+    9.5
+   ],
+   "window_steps": 300,
+   "stride_steps": 100,
+   "fault_step_in_window": 200,
+   "overlap": "windows overlap by 200 steps; pre-fault parts are shared",
+   "link_seeds": [
+    200,
+    201,
+    202,
+    203,
+    204
+   ],
+   "windows": [
+    {
+     "start_step": 4680,
+     "end_step": 4980,
+     "kept": true
+    },
+    {
+     "start_step": 4780,
+     "end_step": 5080,
+     "kept": true
+    },
+    {
+     "start_step": 4880,
+     "end_step": 5180,
+     "kept": true
+    },
+    {
+     "start_step": 4980,
+     "end_step": 5280,
+     "kept": true
+    },
+    {
+     "start_step": 5080,
+     "end_step": 5380,
+     "kept": true
+    },
+    {
+     "start_step": 5180,
+     "end_step": 5480,
+     "kept": true
+    },
+    {
+     "start_step": 5280,
+     "end_step": 5580,
+     "kept": true
+    },
+    {
+     "start_step": 5380,
+     "end_step": 5680,
+     "kept": true
+    },
+    {
+     "start_step": 5480,
+     "end_step": 5780,
+     "kept": false
+    },
+    {
+     "start_step": 5580,
+     "end_step": 5880,
+     "kept": false
+    },
+    {
+     "start_step": 5680,
+     "end_step": 5980,
+     "kept": false
+    },
+    {
+     "start_step": 5780,
+     "end_step": 6080,
+     "kept": true
+    },
+    {
+     "start_step": 5880,
+     "end_step": 6180,
+     "kept": true
+    },
+    {
+     "start_step": 5980,
+     "end_step": 6280,
+     "kept": true
+    },
+    {
+     "start_step": 6080,
+     "end_step": 6380,
+     "kept": true
+    },
+    {
+     "start_step": 6180,
+     "end_step": 6480,
+     "kept": true
+    },
+    {
+     "start_step": 6280,
+     "end_step": 6580,
+     "kept": true
+    },
+    {
+     "start_step": 6380,
+     "end_step": 6680,
+     "kept": true
+    },
+    {
+     "start_step": 6480,
+     "end_step": 6780,
+     "kept": true
+    }
+   ]
+  },
+  "real_events": {
+   "days": [
+    0,
+    35.702777777777776
+   ],
+   "link_seed": 424242,
+   "note": "retrospective: one continuous run over the whole deployment with the detectors calibrated on days 0.5-6.5, so it overlaps the calibration and validation periods"
+  }
+ },
+ "block_exclusion_rule": "a block/window is left out if a real event lies in [start-20, end)",
+ "real_event_rules": {
+  "mote_loss": "last report of the mote + 2 buckets (observed end of reporting, not a verified hardware failure)",
+  "sensor_failure_onset": "first reading with temperature > 60 C or humidity < 0 % or > 100 %"
+ },
+ "n_real_events": {
+  "mote_loss": 54,
+  "sensor_failure_onset": 51
+ },
+ "evaluated_events_rule": "an event is evaluated only if at least 10 motes are present during the whole hour before and the whole hour after it, and it is not in the last hour of the trace (run_intel_experiment.main, function ok)"
+}

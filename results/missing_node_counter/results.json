@@ -1,0 +1,3860 @@
+{
+ "metadata": {
+  "monitor": "missing nodes vs max of last 30 steps",
+  "runtime_min": 5.0557338237762455
+ },
+ "flocklab": {
+  "sky": {
+   "validation": {
+    "25": {
+     "Tri-track OR": {
+      "alarms": 95,
+      "active_steps": 4880,
+      "arl0": 51.36842105263158,
+      "arl0_censored": false,
+      "arl0_lower_bound_garwood": null,
+      "arl0_ci_garwood": [
+       42.02094078977834,
+       63.49150749667615
+      ],
+      "arl0_ci_boot": [
+       41.35593220338983,
+       66.87221651250428
+      ]
+     },
+     "Hybrid": {
+      "alarms": 168,
+      "active_steps": 4880,
+      "arl0": 29.047619047619047,
+      "arl0_censored": false,
+      "arl0_lower_bound_garwood": null,
+      "arl0_ci_garwood": [
+       24.972741228156384,
+       33.99371197363959
+      ],
+      "arl0_ci_boot": [
+       26.666666666666668,
+       32.10526315789473
+      ]
+     },
+     "Missing-node counter": {
+      "alarms": 55,
+      "active_steps": 4880,
+      "arl0": 88.72727272727273,
+      "arl0_censored": false,
+      "arl0_lower_bound_garwood": null,
+      "arl0_ci_garwood": [
+       68.1658878570398,
+       117.77901512859255
+      ],
+      "arl0_ci_boot": [
+       66.82642930503265,
+       128.42105263157893
+      ]
+     }
+    },
+    "50": {
+     "Tri-track OR": {
+      "alarms": 79,
+      "active_steps": 4880,
+      "arl0": 61.77215189873418,
+      "arl0_censored": false,
+      "arl0_lower_bound_garwood": null,
+      "arl0_ci_garwood": [
+       49.56449709528108,
+       78.02376800874201
+      ],
+      "arl0_ci_boot": [
+       48.800000000000004,
+       82.71186440677965
+      ]
+     },
+     "Hybrid": {
+      "alarms": 74,
+      "active_steps": 4880,
+      "arl0": 65.94594594594595,
+      "arl0_censored": false,
+      "arl0_lower_bound_garwood": null,
+      "arl0_ci_garwood": [
+       52.529475345130585,
+       83.98456328548568
+      ],
+      "arl0_ci_boot": [
+       56.0919540229885,
+       80.0
+      ]
+     },
+     "Missing-node counter": {
+      "alarms": 55,
+      "active_steps": 4880,
+      "arl0": 88.72727272727273,
+      "arl0_censored": false,
+      "arl0_lower_bound_garwood": null,
+      "arl0_ci_garwood": [
+       68.1658878570398,
+       117.77901512859255
+      ],
+      "arl0_ci_boot": [
+       66.82642930503265,
+       128.42105263157893
+      ]
+     }
+    },
+    "100": {
+     "Tri-track OR": {
+      "alarms": 63,
+      "active_steps": 4880,
+      "arl0": 77.46031746031746,
+      "arl0_censored": false,
+      "arl0_lower_bound_garwood": null,
+      "arl0_ci_garwood": [
+       60.54262522315815,
+       100.80368256952798
+      ],
+      "arl0_ci_boot": [
+       60.24691358024692,
+       106.08695652173913
+      ]
+     },
+     "Hybrid": {
+      "alarms": 40,
+      "active_steps": 4880,
+      "arl0": 122.0,
+      "arl0_censored": false,
+      "arl0_lower_bound_garwood": null,
+      "arl0_ci_garwood": [
+       89.59282581825045,
+       170.76917181625768
+      ],
+      "arl0_ci_boot": [
+       95.68627450980392,
+       162.66666666666666
+      ]
+     },
+     "Missing-node counter": {
+      "alarms": 0,
+      "active_steps": 4880,
+      "arl0": null,
+      "arl0_censored": true,
+      "arl0_lower_bound_garwood": 1322.8949497272663,
+      "arl0_ci_garwood": [
+       1322.8949497272663,
+       null
+      ],
+      "arl0_ci_boot": [
+       null,
+       null
+      ]
+     }
+    }
+   },
+   "alarms_per_day": {
+    "25": {
+     "Tri-track OR": 0.06428048801768145,
+     "Hybrid": 0.11687361457760263,
+     "Missing-node counter": 0.05259312655992118
+    },
+    "50": {
+     "Tri-track OR": 0.058436807288801317,
+     "Hybrid": 0.023374722915520528,
+     "Missing-node counter": 0.05259312655992118
+    },
+    "100": {
+     "Tri-track OR": 0.04090576510216092,
+     "Hybrid": 0.011687361457760264,
+     "Missing-node counter": 0.0
+    }
+   },
+   "injected": {
+    "node_crash": {
+     "25": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.7868852459016393,
+       "mean_delay_censored_ci95": [
+        0.4918032786885246,
+        1.139344262295082
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.7868852459016393,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.7868852459016393,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 30,
+       "pre_change_far": 0.02459016393442623
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.3278688524590163,
+       "mean_delay_censored_ci95": [
+        1.860655737704918,
+        2.8278688524590163
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.3278688524590163,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 2.3278688524590163,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 67,
+       "pre_change_far": 0.05491803278688524
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.0,
+       "mean_delay_censored_ci95": [
+        0.0,
+        0.0
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.0,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.0,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "50": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.040983606557377,
+       "mean_delay_censored_ci95": [
+        0.8278688524590164,
+        1.287090163934425
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 1.040983606557377,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 1.040983606557377,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 24,
+       "pre_change_far": 0.019672131147540985
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.4836065573770494,
+       "mean_delay_censored_ci95": [
+        2.098360655737705,
+        2.918032786885246
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.4836065573770494,
+       "median_delay_censored": 2.0,
+       "mean_delay_censored_h40": 2.4836065573770494,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 30,
+       "pre_change_far": 0.02459016393442623
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.0,
+       "mean_delay_censored_ci95": [
+        0.0,
+        0.0
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.0,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.0,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "100": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.1229508196721312,
+       "mean_delay_censored_ci95": [
+        0.9180327868852459,
+        1.3690573770491792
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 1.1229508196721312,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 1.1229508196721312,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 20,
+       "pre_change_far": 0.01639344262295082
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.2704918032786887,
+       "mean_delay_censored_ci95": [
+        2.122950819672131,
+        2.4344262295081966
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.2704918032786887,
+       "median_delay_censored": 2.0,
+       "mean_delay_censored_h40": 2.2704918032786887,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 9,
+       "pre_change_far": 0.007377049180327869
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.0,
+       "mean_delay_censored_ci95": [
+        0.0,
+        0.0
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.0,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.0,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     }
+    },
+    "link_degradation": {
+     "25": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.6639344262295082,
+       "mean_delay_censored_ci95": [
+        0.36885245901639346,
+        1.0165983606557365
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.6639344262295082,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.6639344262295082,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 30,
+       "pre_change_far": 0.02459016393442623
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.8114754098360655,
+       "mean_delay_censored_ci95": [
+        1.3524590163934427,
+        2.319672131147541
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 1.8114754098360655,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 1.8114754098360655,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 67,
+       "pre_change_far": 0.05491803278688524
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 24.098360655737704,
+       "mean_delay_censored_ci95": [
+        22.06495901639344,
+        25.95922131147541
+       ],
+       "miss_rate": 0.7295081967213115,
+       "cond_mean_delay": 8.181818181818182,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 31.39344262295082,
+       "miss_rate_h40": 0.7295081967213115,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "50": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.47540983606557374,
+       "mean_delay_censored_ci95": [
+        0.2459016393442623,
+        0.7459016393442623
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.47540983606557374,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.47540983606557374,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 24,
+       "pre_change_far": 0.019672131147540985
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.1229508196721312,
+       "mean_delay_censored_ci95": [
+        0.7129098360655738,
+        1.5655737704918034
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 1.1229508196721312,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 1.1229508196721312,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 30,
+       "pre_change_far": 0.02459016393442623
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 24.098360655737704,
+       "mean_delay_censored_ci95": [
+        22.06495901639344,
+        25.95922131147541
+       ],
+       "miss_rate": 0.7295081967213115,
+       "cond_mean_delay": 8.181818181818182,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 31.39344262295082,
+       "miss_rate_h40": 0.7295081967213115,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "100": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.4262295081967213,
+       "mean_delay_censored_ci95": [
+        0.19672131147540983,
+        0.6967213114754098
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.4262295081967213,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.4262295081967213,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 20,
+       "pre_change_far": 0.01639344262295082
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.3360655737704918,
+       "mean_delay_censored_ci95": [
+        0.22131147540983606,
+        0.4672131147540984
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.3360655737704918,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.3360655737704918,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 9,
+       "pre_change_far": 0.007377049180327869
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 30.0,
+       "mean_delay_censored_ci95": [
+        30.0,
+        30.0
+       ],
+       "miss_rate": 1.0,
+       "cond_mean_delay": null,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 40.0,
+       "miss_rate_h40": 1.0,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     }
+    },
+    "partition": {
+     "25": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.6639344262295082,
+       "mean_delay_censored_ci95": [
+        0.36885245901639346,
+        1.0165983606557365
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.6639344262295082,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.6639344262295082,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 30,
+       "pre_change_far": 0.02459016393442623
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.819672131147541,
+       "mean_delay_censored_ci95": [
+        1.3524590163934427,
+        2.3114754098360657
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 1.819672131147541,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 1.819672131147541,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 67,
+       "pre_change_far": 0.05491803278688524
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 24.098360655737704,
+       "mean_delay_censored_ci95": [
+        22.06495901639344,
+        25.95922131147541
+       ],
+       "miss_rate": 0.7295081967213115,
+       "cond_mean_delay": 8.181818181818182,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 31.39344262295082,
+       "miss_rate_h40": 0.7295081967213115,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "50": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.47540983606557374,
+       "mean_delay_censored_ci95": [
+        0.2459016393442623,
+        0.7459016393442623
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.47540983606557374,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.47540983606557374,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 24,
+       "pre_change_far": 0.019672131147540985
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.0901639344262295,
+       "mean_delay_censored_ci95": [
+        0.680327868852459,
+        1.5329918032786873
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 1.0901639344262295,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 1.0901639344262295,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 30,
+       "pre_change_far": 0.02459016393442623
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 24.098360655737704,
+       "mean_delay_censored_ci95": [
+        22.06495901639344,
+        25.95922131147541
+       ],
+       "miss_rate": 0.7295081967213115,
+       "cond_mean_delay": 8.181818181818182,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 31.39344262295082,
+       "miss_rate_h40": 0.7295081967213115,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "100": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.4262295081967213,
+       "mean_delay_censored_ci95": [
+        0.19672131147540983,
+        0.6967213114754098
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.4262295081967213,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.4262295081967213,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 20,
+       "pre_change_far": 0.01639344262295082
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.12295081967213115,
+       "mean_delay_censored_ci95": [
+        0.040983606557377046,
+        0.23770491803278687
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.12295081967213115,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.12295081967213115,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 9,
+       "pre_change_far": 0.007377049180327869
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 30.0,
+       "mean_delay_censored_ci95": [
+        30.0,
+        30.0
+       ],
+       "miss_rate": 1.0,
+       "cond_mean_delay": null,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 40.0,
+       "miss_rate_h40": 1.0,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     }
+    },
+    "prr_attenuation": {
+     "25": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.2622950819672132,
+       "mean_delay_censored_ci95": [
+        0.6309426229508197,
+        2.1065573770491803
+       ],
+       "miss_rate": 0.016393442622950838,
+       "cond_mean_delay": 0.7833333333333333,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 1.4262295081967213,
+       "miss_rate_h40": 0.016393442622950838,
+       "pre_change_false_alarms": 30,
+       "pre_change_far": 0.02459016393442623
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.237704918032787,
+       "mean_delay_censored_ci95": [
+        1.7377049180327868,
+        2.762295081967213
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.237704918032787,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 2.237704918032787,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 67,
+       "pre_change_far": 0.05491803278688524
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 24.098360655737704,
+       "mean_delay_censored_ci95": [
+        22.06495901639344,
+        25.95922131147541
+       ],
+       "miss_rate": 0.7295081967213115,
+       "cond_mean_delay": 8.181818181818182,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 31.39344262295082,
+       "miss_rate_h40": 0.7295081967213115,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "50": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.0491803278688525,
+       "mean_delay_censored_ci95": [
+        0.44241803278688524,
+        1.8528688524590142
+       ],
+       "miss_rate": 0.016393442622950838,
+       "cond_mean_delay": 0.5666666666666667,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 1.2131147540983607,
+       "miss_rate_h40": 0.016393442622950838,
+       "pre_change_false_alarms": 24,
+       "pre_change_far": 0.019672131147540985
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.7459016393442623,
+       "mean_delay_censored_ci95": [
+        1.3524590163934427,
+        2.1721311475409837
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 1.7459016393442623,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 1.7459016393442623,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 30,
+       "pre_change_far": 0.02459016393442623
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 24.098360655737704,
+       "mean_delay_censored_ci95": [
+        22.06495901639344,
+        25.95922131147541
+       ],
+       "miss_rate": 0.7295081967213115,
+       "cond_mean_delay": 8.181818181818182,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 31.39344262295082,
+       "miss_rate_h40": 0.7295081967213115,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "100": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.7377049180327869,
+       "mean_delay_censored_ci95": [
+        0.28688524590163933,
+        1.38545081967213
+       ],
+       "miss_rate": 0.008196721311475419,
+       "cond_mean_delay": 0.49586776859504134,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.819672131147541,
+       "miss_rate_h40": 0.008196721311475419,
+       "pre_change_false_alarms": 20,
+       "pre_change_far": 0.01639344262295082
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.040983606557377,
+       "mean_delay_censored_ci95": [
+        0.9426229508196722,
+        1.1721311475409837
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 1.040983606557377,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 1.040983606557377,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 9,
+       "pre_change_far": 0.007377049180327869
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 30.0,
+       "mean_delay_censored_ci95": [
+        30.0,
+        30.0
+       ],
+       "miss_rate": 1.0,
+       "cond_mean_delay": null,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 40.0,
+       "miss_rate_h40": 1.0,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     }
+    },
+    "node_radio_degradation": {
+     "25": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.9672131147540983,
+       "mean_delay_censored_ci95": [
+        0.6721311475409836,
+        1.319672131147541
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.9672131147540983,
+       "median_delay_censored": 0.5,
+       "mean_delay_censored_h40": 0.9672131147540983,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 30,
+       "pre_change_far": 0.02459016393442623
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.418032786885246,
+       "mean_delay_censored_ci95": [
+        1.975204918032787,
+        2.9098360655737703
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.418032786885246,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 2.418032786885246,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 67,
+       "pre_change_far": 0.05491803278688524
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 24.098360655737704,
+       "mean_delay_censored_ci95": [
+        22.06495901639344,
+        25.95922131147541
+       ],
+       "miss_rate": 0.7295081967213115,
+       "cond_mean_delay": 8.181818181818182,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 31.39344262295082,
+       "miss_rate_h40": 0.7295081967213115,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "50": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.0245901639344261,
+       "mean_delay_censored_ci95": [
+        0.7868852459016393,
+        1.3032786885245902
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 1.0245901639344261,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 1.0245901639344261,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 24,
+       "pre_change_far": 0.019672131147540985
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.5,
+       "mean_delay_censored_ci95": [
+        2.0571721311475413,
+        2.9836065573770494
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.5,
+       "median_delay_censored": 2.0,
+       "mean_delay_censored_h40": 2.5,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 30,
+       "pre_change_far": 0.02459016393442623
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 24.098360655737704,
+       "mean_delay_censored_ci95": [
+        22.06495901639344,
+        25.95922131147541
+       ],
+       "miss_rate": 0.7295081967213115,
+       "cond_mean_delay": 8.181818181818182,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 31.39344262295082,
+       "miss_rate_h40": 0.7295081967213115,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "100": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.2377049180327868,
+       "mean_delay_censored_ci95": [
+        0.9918032786885246,
+        1.5163934426229508
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 1.2377049180327868,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 1.2377049180327868,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 20,
+       "pre_change_far": 0.01639344262295082
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.581967213114754,
+       "mean_delay_censored_ci95": [
+        2.2704918032786887,
+        2.9262295081967213
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.581967213114754,
+       "median_delay_censored": 2.0,
+       "mean_delay_censored_h40": 2.581967213114754,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 9,
+       "pre_change_far": 0.007377049180327869
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 30.0,
+       "mean_delay_censored_ci95": [
+        30.0,
+        30.0
+       ],
+       "miss_rate": 1.0,
+       "cond_mean_delay": null,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 40.0,
+       "miss_rate_h40": 1.0,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     }
+    },
+    "node_crash_1node": {
+     "25": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 18.434426229508198,
+       "mean_delay_censored_ci95": [
+        16.155327868852456,
+        20.54938524590164
+       ],
+       "miss_rate": 0.4590163934426229,
+       "cond_mean_delay": 8.621212121212121,
+       "median_delay_censored": 23.5,
+       "mean_delay_censored_h40": 23.024590163934427,
+       "miss_rate_h40": 0.4590163934426229,
+       "pre_change_false_alarms": 30,
+       "pre_change_far": 0.02459016393442623
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 12.663934426229508,
+       "mean_delay_censored_ci95": [
+        11.131147540983607,
+        14.19672131147541
+       ],
+       "miss_rate": 0.0901639344262295,
+       "cond_mean_delay": 10.945945945945946,
+       "median_delay_censored": 11.5,
+       "mean_delay_censored_h40": 13.565573770491802,
+       "miss_rate_h40": 0.0901639344262295,
+       "pre_change_false_alarms": 67,
+       "pre_change_far": 0.05491803278688524
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.4918032786885246,
+       "mean_delay_censored_ci95": [
+        0.0,
+        1.2295081967213115
+       ],
+       "miss_rate": 0.016393442622950838,
+       "cond_mean_delay": 0.0,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.6557377049180327,
+       "miss_rate_h40": 0.016393442622950838,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "50": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 22.262295081967213,
+       "mean_delay_censored_ci95": [
+        20.122745901639345,
+        24.237909836065572
+       ],
+       "miss_rate": 0.6311475409836065,
+       "cond_mean_delay": 9.022222222222222,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 28.57377049180328,
+       "miss_rate_h40": 0.6311475409836065,
+       "pre_change_false_alarms": 24,
+       "pre_change_far": 0.019672131147540985
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 18.508196721311474,
+       "mean_delay_censored_ci95": [
+        16.87704918032787,
+        20.254303278688525
+       ],
+       "miss_rate": 0.25409836065573765,
+       "cond_mean_delay": 14.593406593406593,
+       "median_delay_censored": 19.5,
+       "mean_delay_censored_h40": 21.049180327868854,
+       "miss_rate_h40": 0.25409836065573765,
+       "pre_change_false_alarms": 30,
+       "pre_change_far": 0.02459016393442623
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.4918032786885246,
+       "mean_delay_censored_ci95": [
+        0.0,
+        1.2295081967213115
+       ],
+       "miss_rate": 0.016393442622950838,
+       "cond_mean_delay": 0.0,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.6557377049180327,
+       "miss_rate_h40": 0.016393442622950838,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "100": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 23.918032786885245,
+       "mean_delay_censored_ci95": [
+        22.016393442622952,
+        25.680532786885244
+       ],
+       "miss_rate": 0.6967213114754098,
+       "cond_mean_delay": 9.945945945945946,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 30.885245901639344,
+       "miss_rate_h40": 0.6967213114754098,
+       "pre_change_false_alarms": 20,
+       "pre_change_far": 0.01639344262295082
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 23.16393442622951,
+       "mean_delay_censored_ci95": [
+        21.499590163934425,
+        24.787295081967212
+       ],
+       "miss_rate": 0.5491803278688525,
+       "cond_mean_delay": 14.836363636363636,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 28.65573770491803,
+       "miss_rate_h40": 0.5491803278688525,
+       "pre_change_false_alarms": 9,
+       "pre_change_far": 0.007377049180327869
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 27.30327868852459,
+       "mean_delay_censored_ci95": [
+        25.814344262295084,
+        28.770491803278688
+       ],
+       "miss_rate": 0.9098360655737705,
+       "cond_mean_delay": 0.09090909090909091,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 36.40163934426229,
+       "miss_rate_h40": 0.9098360655737705,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     }
+    },
+    "link_degradation_10pct": {
+     "25": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.639344262295082,
+       "mean_delay_censored_ci95": [
+        1.2540983606557377,
+        2.057377049180328
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 1.639344262295082,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 1.639344262295082,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 30,
+       "pre_change_far": 0.02459016393442623
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 3.860655737704918,
+       "mean_delay_censored_ci95": [
+        3.2293032786885245,
+        4.491803278688525
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 3.860655737704918,
+       "median_delay_censored": 2.0,
+       "mean_delay_censored_h40": 3.860655737704918,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 67,
+       "pre_change_far": 0.05491803278688524
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 24.098360655737704,
+       "mean_delay_censored_ci95": [
+        22.06495901639344,
+        25.95922131147541
+       ],
+       "miss_rate": 0.7295081967213115,
+       "cond_mean_delay": 8.181818181818182,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 31.39344262295082,
+       "miss_rate_h40": 0.7295081967213115,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "50": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.9344262295081966,
+       "mean_delay_censored_ci95": [
+        1.5,
+        2.5
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 1.9344262295081966,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 1.9344262295081966,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 24,
+       "pre_change_far": 0.019672131147540985
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 4.762295081967213,
+       "mean_delay_censored_ci95": [
+        3.942622950819672,
+        5.622950819672131
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 4.762295081967213,
+       "median_delay_censored": 3.0,
+       "mean_delay_censored_h40": 4.762295081967213,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 30,
+       "pre_change_far": 0.02459016393442623
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 24.098360655737704,
+       "mean_delay_censored_ci95": [
+        22.06495901639344,
+        25.95922131147541
+       ],
+       "miss_rate": 0.7295081967213115,
+       "cond_mean_delay": 8.181818181818182,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 31.39344262295082,
+       "miss_rate_h40": 0.7295081967213115,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "100": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.401639344262295,
+       "mean_delay_censored_ci95": [
+        1.9508196721311475,
+        2.959221311475409
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.401639344262295,
+       "median_delay_censored": 2.0,
+       "mean_delay_censored_h40": 2.401639344262295,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 20,
+       "pre_change_far": 0.01639344262295082
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 5.655737704918033,
+       "mean_delay_censored_ci95": [
+        4.82766393442623,
+        6.573770491803279
+       ],
+       "miss_rate": 0.008196721311475419,
+       "cond_mean_delay": 5.454545454545454,
+       "median_delay_censored": 4.0,
+       "mean_delay_censored_h40": 5.737704918032787,
+       "miss_rate_h40": 0.008196721311475419,
+       "pre_change_false_alarms": 9,
+       "pre_change_far": 0.007377049180327869
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 30.0,
+       "mean_delay_censored_ci95": [
+        30.0,
+        30.0
+       ],
+       "miss_rate": 1.0,
+       "cond_mean_delay": null,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 40.0,
+       "miss_rate_h40": 1.0,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     }
+    },
+    "prr_attenuation_0.85": {
+     "25": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.778688524590164,
+       "mean_delay_censored_ci95": [
+        0.8852459016393442,
+        2.8526639344262286
+       ],
+       "miss_rate": 0.024590163934426257,
+       "cond_mean_delay": 1.0672268907563025,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 2.0245901639344264,
+       "miss_rate_h40": 0.024590163934426257,
+       "pre_change_false_alarms": 30,
+       "pre_change_far": 0.02459016393442623
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.639344262295082,
+       "mean_delay_censored_ci95": [
+        2.081967213114754,
+        3.1885245901639343
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.639344262295082,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 2.639344262295082,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 67,
+       "pre_change_far": 0.05491803278688524
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 24.098360655737704,
+       "mean_delay_censored_ci95": [
+        22.06495901639344,
+        25.95922131147541
+       ],
+       "miss_rate": 0.7295081967213115,
+       "cond_mean_delay": 8.181818181818182,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 31.39344262295082,
+       "miss_rate_h40": 0.7295081967213115,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "50": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.057377049180328,
+       "mean_delay_censored_ci95": [
+        0.9508196721311475,
+        3.401639344262295
+       ],
+       "miss_rate": 0.049180327868852514,
+       "cond_mean_delay": 0.6120689655172413,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 2.5491803278688523,
+       "miss_rate_h40": 0.049180327868852514,
+       "pre_change_false_alarms": 24,
+       "pre_change_far": 0.019672131147540985
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.057377049180328,
+       "mean_delay_censored_ci95": [
+        1.6147540983606556,
+        2.557377049180328
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.057377049180328,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 2.057377049180328,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 30,
+       "pre_change_far": 0.02459016393442623
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 24.098360655737704,
+       "mean_delay_censored_ci95": [
+        22.06495901639344,
+        25.95922131147541
+       ],
+       "miss_rate": 0.7295081967213115,
+       "cond_mean_delay": 8.181818181818182,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 31.39344262295082,
+       "miss_rate_h40": 0.7295081967213115,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "100": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.0819672131147542,
+       "mean_delay_censored_ci95": [
+        0.4262295081967213,
+        1.8772540983606545
+       ],
+       "miss_rate": 0.016393442622950838,
+       "cond_mean_delay": 0.6,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 1.2459016393442623,
+       "miss_rate_h40": 0.016393442622950838,
+       "pre_change_false_alarms": 20,
+       "pre_change_far": 0.01639344262295082
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.1147540983606556,
+       "mean_delay_censored_ci95": [
+        0.9836065573770492,
+        1.3032786885245902
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 1.1147540983606556,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 1.1147540983606556,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 9,
+       "pre_change_far": 0.007377049180327869
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 30.0,
+       "mean_delay_censored_ci95": [
+        30.0,
+        30.0
+       ],
+       "miss_rate": 1.0,
+       "cond_mean_delay": null,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 40.0,
+       "miss_rate_h40": 1.0,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     }
+    },
+    "node_radio_degradation_1node": {
+     "25": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 13.10655737704918,
+       "mean_delay_censored_ci95": [
+        11.057377049180328,
+        15.303483606557377
+       ],
+       "miss_rate": 0.25409836065573765,
+       "cond_mean_delay": 7.351648351648351,
+       "median_delay_censored": 7.0,
+       "mean_delay_censored_h40": 15.647540983606557,
+       "miss_rate_h40": 0.25409836065573765,
+       "pre_change_false_alarms": 30,
+       "pre_change_far": 0.02459016393442623
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 9.672131147540984,
+       "mean_delay_censored_ci95": [
+        8.434426229508198,
+        10.934426229508198
+       ],
+       "miss_rate": 0.024590163934426257,
+       "cond_mean_delay": 9.159663865546218,
+       "median_delay_censored": 8.0,
+       "mean_delay_censored_h40": 9.918032786885245,
+       "miss_rate_h40": 0.024590163934426257,
+       "pre_change_false_alarms": 67,
+       "pre_change_far": 0.05491803278688524
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 24.098360655737704,
+       "mean_delay_censored_ci95": [
+        22.06495901639344,
+        25.95922131147541
+       ],
+       "miss_rate": 0.7295081967213115,
+       "cond_mean_delay": 8.181818181818182,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 31.39344262295082,
+       "miss_rate_h40": 0.7295081967213115,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "50": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 15.459016393442623,
+       "mean_delay_censored_ci95": [
+        13.245901639344263,
+        17.639344262295083
+       ],
+       "miss_rate": 0.34426229508196726,
+       "cond_mean_delay": 7.825,
+       "median_delay_censored": 10.5,
+       "mean_delay_censored_h40": 18.901639344262296,
+       "miss_rate_h40": 0.34426229508196726,
+       "pre_change_false_alarms": 24,
+       "pre_change_far": 0.019672131147540985
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 13.459016393442623,
+       "mean_delay_censored_ci95": [
+        11.811270491803278,
+        15.163934426229508
+       ],
+       "miss_rate": 0.139344262295082,
+       "cond_mean_delay": 10.780952380952382,
+       "median_delay_censored": 13.0,
+       "mean_delay_censored_h40": 14.852459016393443,
+       "miss_rate_h40": 0.139344262295082,
+       "pre_change_false_alarms": 30,
+       "pre_change_far": 0.02459016393442623
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 24.098360655737704,
+       "mean_delay_censored_ci95": [
+        22.06495901639344,
+        25.95922131147541
+       ],
+       "miss_rate": 0.7295081967213115,
+       "cond_mean_delay": 8.181818181818182,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 31.39344262295082,
+       "miss_rate_h40": 0.7295081967213115,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "100": {
+      "Tri-track OR": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 18.278688524590162,
+       "mean_delay_censored_ci95": [
+        16.221106557377052,
+        20.50840163934426
+       ],
+       "miss_rate": 0.42622950819672134,
+       "cond_mean_delay": 9.571428571428571,
+       "median_delay_censored": 26.0,
+       "mean_delay_censored_h40": 22.540983606557376,
+       "miss_rate_h40": 0.42622950819672134,
+       "pre_change_false_alarms": 20,
+       "pre_change_far": 0.01639344262295082
+      },
+      "Hybrid": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 19.016393442622952,
+       "mean_delay_censored_ci95": [
+        17.221106557377052,
+        20.89344262295082
+       ],
+       "miss_rate": 0.360655737704918,
+       "cond_mean_delay": 12.820512820512821,
+       "median_delay_censored": 19.5,
+       "mean_delay_censored_h40": 22.62295081967213,
+       "miss_rate_h40": 0.360655737704918,
+       "pre_change_false_alarms": 9,
+       "pre_change_far": 0.007377049180327869
+      },
+      "Missing-node counter": {
+       "n_episodes": 122,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 30.0,
+       "mean_delay_censored_ci95": [
+        30.0,
+        30.0
+       ],
+       "miss_rate": 1.0,
+       "cond_mean_delay": null,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 40.0,
+       "miss_rate_h40": 1.0,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     }
+    }
+   }
+  },
+  "dpp": {
+   "validation": {
+    "25": {
+     "Tri-track OR": {
+      "alarms": 166,
+      "active_steps": 4480,
+      "arl0": 26.987951807228917,
+      "arl0_censored": false,
+      "arl0_lower_bound_garwood": null,
+      "arl0_ci_garwood": [
+       23.180994345989028,
+       31.614371727735648
+      ],
+      "arl0_ci_boot": [
+       23.089808014431146,
+       32.7007299270073
+      ]
+     },
+     "Hybrid": {
+      "alarms": 164,
+      "active_steps": 4480,
+      "arl0": 27.317073170731707,
+      "arl0_censored": false,
+      "arl0_lower_bound_garwood": null,
+      "arl0_ci_garwood": [
+       23.4420505278104,
+       32.03194900313597
+      ],
+      "arl0_ci_boot": [
+       24.75138121546961,
+       30.476190476190474
+      ]
+     },
+     "Missing-node counter": {
+      "alarms": 122,
+      "active_steps": 4480,
+      "arl0": 36.721311475409834,
+      "arl0_censored": false,
+      "arl0_lower_bound_garwood": null,
+      "arl0_ci_garwood": [
+       30.754831371616426,
+       44.21912590528948
+      ],
+      "arl0_ci_boot": [
+       31.111111111111114,
+       44.8
+      ]
+     }
+    },
+    "50": {
+     "Tri-track OR": {
+      "alarms": 61,
+      "active_steps": 4480,
+      "arl0": 73.44262295081967,
+      "arl0_censored": false,
+      "arl0_lower_bound_garwood": null,
+      "arl0_ci_garwood": [
+       57.174177569482545,
+       96.01337350874779
+      ],
+      "arl0_ci_boot": [
+       54.63414634146341,
+       106.66666666666667
+      ]
+     },
+     "Hybrid": {
+      "alarms": 100,
+      "active_steps": 4480,
+      "arl0": 44.8,
+      "arl0_censored": false,
+      "arl0_lower_bound_garwood": null,
+      "arl0_ci_garwood": [
+       36.83398912616051,
+       55.061212351098504
+      ],
+      "arl0_ci_boot": [
+       39.29824561403509,
+       53.333333333333336
+      ]
+     },
+     "Missing-node counter": {
+      "alarms": 122,
+      "active_steps": 4480,
+      "arl0": 36.721311475409834,
+      "arl0_censored": false,
+      "arl0_lower_bound_garwood": null,
+      "arl0_ci_garwood": [
+       30.754831371616426,
+       44.21912590528948
+      ],
+      "arl0_ci_boot": [
+       31.111111111111114,
+       44.8
+      ]
+     }
+    },
+    "100": {
+     "Tri-track OR": {
+      "alarms": 25,
+      "active_steps": 4480,
+      "arl0": 179.2,
+      "arl0_censored": false,
+      "arl0_lower_bound_garwood": null,
+      "arl0_ci_garwood": [
+       121.39298987782158,
+       276.90760237065143
+      ],
+      "arl0_ci_boot": [
+       121.08108108108108,
+       320.0
+      ]
+     },
+     "Hybrid": {
+      "alarms": 75,
+      "active_steps": 4480,
+      "arl0": 59.733333333333334,
+      "arl0_censored": false,
+      "arl0_lower_bound_garwood": null,
+      "arl0_ci_garwood": [
+       47.652908409778014,
+       75.94216893125916
+      ],
+      "arl0_ci_boot": [
+       49.77777777777777,
+       74.66666666666667
+      ]
+     },
+     "Missing-node counter": {
+      "alarms": 24,
+      "active_steps": 4480,
+      "arl0": 186.66666666666666,
+      "arl0_censored": false,
+      "arl0_lower_bound_garwood": null,
+      "arl0_ci_garwood": [
+       125.4547117447164,
+       291.33942469019416
+      ],
+      "arl0_ci_boot": [
+       117.89473684210527,
+       407.2727272727273
+      ]
+     }
+    }
+   },
+   "alarms_per_day": {
+    "25": {
+     "Tri-track OR": 0.12538589408691522,
+     "Hybrid": 0.10828781762051769,
+     "Missing-node counter": 0.11398717644265019
+    },
+    "50": {
+     "Tri-track OR": 0.045594870577060076,
+     "Hybrid": 0.045594870577060076,
+     "Missing-node counter": 0.11398717644265019
+    },
+    "100": {
+     "Tri-track OR": 0.011398717644265019,
+     "Hybrid": 0.03419615293279506,
+     "Missing-node counter": 0.022797435288530038
+    }
+   },
+   "injected": {
+    "node_crash": {
+     "25": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.4196428571428572,
+       "mean_delay_censored_ci95": [
+        0.8571428571428571,
+        2.1520089285714277
+       ],
+       "miss_rate": 0.008928571428571397,
+       "cond_mean_delay": 1.162162162162162,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 1.5089285714285714,
+       "miss_rate_h40": 0.008928571428571397,
+       "pre_change_false_alarms": 47,
+       "pre_change_far": 0.04196428571428571
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 3.6160714285714284,
+       "mean_delay_censored_ci95": [
+        3.25,
+        4.0
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 3.6160714285714284,
+       "median_delay_censored": 3.0,
+       "mean_delay_censored_h40": 3.6160714285714284,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 63,
+       "pre_change_far": 0.05625
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.0,
+       "mean_delay_censored_ci95": [
+        0.0,
+        0.0
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.0,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.0,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "50": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.0,
+       "mean_delay_censored_ci95": [
+        1.6607142857142858,
+        2.4464285714285716
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.0,
+       "median_delay_censored": 2.0,
+       "mean_delay_censored_h40": 2.0,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 22,
+       "pre_change_far": 0.019642857142857142
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 4.517857142857143,
+       "mean_delay_censored_ci95": [
+        4.098214285714286,
+        4.946428571428571
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 4.517857142857143,
+       "median_delay_censored": 5.0,
+       "mean_delay_censored_h40": 4.517857142857143,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 37,
+       "pre_change_far": 0.033035714285714286
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.0,
+       "mean_delay_censored_ci95": [
+        0.0,
+        0.0
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.0,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.0,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "100": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 3.375,
+       "mean_delay_censored_ci95": [
+        3.0,
+        3.946651785714285
+       ],
+       "miss_rate": 0.008928571428571397,
+       "cond_mean_delay": 3.135135135135135,
+       "median_delay_censored": 3.0,
+       "mean_delay_censored_h40": 3.4642857142857144,
+       "miss_rate_h40": 0.008928571428571397,
+       "pre_change_false_alarms": 11,
+       "pre_change_far": 0.009821428571428571
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 5.125,
+       "mean_delay_censored_ci95": [
+        4.714285714285714,
+        5.5625
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 5.125,
+       "median_delay_censored": 5.0,
+       "mean_delay_censored_h40": 5.125,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 25,
+       "pre_change_far": 0.022321428571428572
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.026785714285714284,
+       "mean_delay_censored_ci95": [
+        0.0,
+        0.08035714285714286
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.026785714285714284,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.026785714285714284,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     }
+    },
+    "link_degradation": {
+     "25": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.1696428571428572,
+       "mean_delay_censored_ci95": [
+        0.7589285714285714,
+        1.5805803571428558
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 1.1696428571428572,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 1.1696428571428572,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 47,
+       "pre_change_far": 0.04196428571428571
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.330357142857143,
+       "mean_delay_censored_ci95": [
+        1.9196428571428572,
+        2.7412946428571416
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.330357142857143,
+       "median_delay_censored": 2.0,
+       "mean_delay_censored_h40": 2.330357142857143,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 63,
+       "pre_change_far": 0.05625
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 16.160714285714285,
+       "mean_delay_censored_ci95": [
+        13.874776785714285,
+        18.571875
+       ],
+       "miss_rate": 0.3482142857142857,
+       "cond_mean_delay": 8.767123287671232,
+       "median_delay_censored": 17.0,
+       "mean_delay_censored_h40": 19.642857142857142,
+       "miss_rate_h40": 0.3482142857142857,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "50": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.6785714285714286,
+       "mean_delay_censored_ci95": [
+        0.3837053571428572,
+        1.0448660714285702
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.6785714285714286,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.6785714285714286,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 22,
+       "pre_change_far": 0.019642857142857142
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.3125,
+       "mean_delay_censored_ci95": [
+        1.9285714285714286,
+        2.7232142857142856
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.3125,
+       "median_delay_censored": 2.0,
+       "mean_delay_censored_h40": 2.3125,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 37,
+       "pre_change_far": 0.033035714285714286
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 16.160714285714285,
+       "mean_delay_censored_ci95": [
+        13.874776785714285,
+        18.571875
+       ],
+       "miss_rate": 0.3482142857142857,
+       "cond_mean_delay": 8.767123287671232,
+       "median_delay_censored": 17.0,
+       "mean_delay_censored_h40": 19.642857142857142,
+       "miss_rate_h40": 0.3482142857142857,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "100": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.2678571428571428,
+       "mean_delay_censored_ci95": [
+        1.0982142857142858,
+        1.4464285714285714
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 1.2678571428571428,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 1.2678571428571428,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 11,
+       "pre_change_far": 0.009821428571428571
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.9464285714285716,
+       "mean_delay_censored_ci95": [
+        2.5982142857142856,
+        3.3125
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.9464285714285716,
+       "median_delay_censored": 3.0,
+       "mean_delay_censored_h40": 2.9464285714285716,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 25,
+       "pre_change_far": 0.022321428571428572
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 27.348214285714285,
+       "mean_delay_censored_ci95": [
+        25.758928571428573,
+        28.696428571428573
+       ],
+       "miss_rate": 0.8839285714285714,
+       "cond_mean_delay": 7.153846153846154,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 36.1875,
+       "miss_rate_h40": 0.8839285714285714,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     }
+    },
+    "partition": {
+     "25": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.1696428571428572,
+       "mean_delay_censored_ci95": [
+        0.7589285714285714,
+        1.5805803571428558
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 1.1696428571428572,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 1.1696428571428572,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 47,
+       "pre_change_far": 0.04196428571428571
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.044642857142857,
+       "mean_delay_censored_ci95": [
+        1.633705357142857,
+        2.482142857142857
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.044642857142857,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 2.044642857142857,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 63,
+       "pre_change_far": 0.05625
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 16.160714285714285,
+       "mean_delay_censored_ci95": [
+        13.874776785714285,
+        18.571875
+       ],
+       "miss_rate": 0.3482142857142857,
+       "cond_mean_delay": 8.767123287671232,
+       "median_delay_censored": 17.0,
+       "mean_delay_censored_h40": 19.642857142857142,
+       "miss_rate_h40": 0.3482142857142857,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "50": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.6071428571428571,
+       "mean_delay_censored_ci95": [
+        0.30357142857142855,
+        0.9732142857142857
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.6071428571428571,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.6071428571428571,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 22,
+       "pre_change_far": 0.019642857142857142
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.107142857142857,
+       "mean_delay_censored_ci95": [
+        1.7140624999999998,
+        2.517857142857143
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.107142857142857,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 2.107142857142857,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 37,
+       "pre_change_far": 0.033035714285714286
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 16.160714285714285,
+       "mean_delay_censored_ci95": [
+        13.874776785714285,
+        18.571875
+       ],
+       "miss_rate": 0.3482142857142857,
+       "cond_mean_delay": 8.767123287671232,
+       "median_delay_censored": 17.0,
+       "mean_delay_censored_h40": 19.642857142857142,
+       "miss_rate_h40": 0.3482142857142857,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "100": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.9821428571428571,
+       "mean_delay_censored_ci95": [
+        0.8214285714285714,
+        1.1698660714285702
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.9821428571428571,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 0.9821428571428571,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 11,
+       "pre_change_far": 0.009821428571428571
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.125,
+       "mean_delay_censored_ci95": [
+        1.75,
+        2.535937499999999
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.125,
+       "median_delay_censored": 2.0,
+       "mean_delay_censored_h40": 2.125,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 25,
+       "pre_change_far": 0.022321428571428572
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 27.348214285714285,
+       "mean_delay_censored_ci95": [
+        25.758928571428573,
+        28.696428571428573
+       ],
+       "miss_rate": 0.8839285714285714,
+       "cond_mean_delay": 7.153846153846154,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 36.1875,
+       "miss_rate_h40": 0.8839285714285714,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     }
+    },
+    "prr_attenuation": {
+     "25": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.5803571428571428,
+       "mean_delay_censored_ci95": [
+        0.9732142857142857,
+        2.3392857142857144
+       ],
+       "miss_rate": 0.008928571428571397,
+       "cond_mean_delay": 1.3243243243243243,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 1.6696428571428572,
+       "miss_rate_h40": 0.008928571428571397,
+       "pre_change_false_alarms": 47,
+       "pre_change_far": 0.04196428571428571
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.4642857142857144,
+       "mean_delay_censored_ci95": [
+        2.080357142857143,
+        2.875
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.4642857142857144,
+       "median_delay_censored": 2.0,
+       "mean_delay_censored_h40": 2.4642857142857144,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 63,
+       "pre_change_far": 0.05625
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 16.160714285714285,
+       "mean_delay_censored_ci95": [
+        13.874776785714285,
+        18.571875
+       ],
+       "miss_rate": 0.3482142857142857,
+       "cond_mean_delay": 8.767123287671232,
+       "median_delay_censored": 17.0,
+       "mean_delay_censored_h40": 19.642857142857142,
+       "miss_rate_h40": 0.3482142857142857,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "50": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.0,
+       "mean_delay_censored_ci95": [
+        1.2410714285714286,
+        3.009151785714285
+       ],
+       "miss_rate": 0.0267857142857143,
+       "cond_mean_delay": 1.2293577981651376,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 2.267857142857143,
+       "miss_rate_h40": 0.0267857142857143,
+       "pre_change_false_alarms": 22,
+       "pre_change_far": 0.019642857142857142
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.6160714285714284,
+       "mean_delay_censored_ci95": [
+        2.267857142857143,
+        2.9732142857142856
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.6160714285714284,
+       "median_delay_censored": 2.0,
+       "mean_delay_censored_h40": 2.6160714285714284,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 37,
+       "pre_change_far": 0.033035714285714286
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 16.160714285714285,
+       "mean_delay_censored_ci95": [
+        13.874776785714285,
+        18.571875
+       ],
+       "miss_rate": 0.3482142857142857,
+       "cond_mean_delay": 8.767123287671232,
+       "median_delay_censored": 17.0,
+       "mean_delay_censored_h40": 19.642857142857142,
+       "miss_rate_h40": 0.3482142857142857,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "100": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.9017857142857142,
+       "mean_delay_censored_ci95": [
+        1.7857142857142858,
+        2.0357142857142856
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 1.9017857142857142,
+       "median_delay_censored": 2.0,
+       "mean_delay_censored_h40": 1.9017857142857142,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 11,
+       "pre_change_far": 0.009821428571428571
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.7767857142857144,
+       "mean_delay_censored_ci95": [
+        2.4375,
+        3.1517857142857144
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.7767857142857144,
+       "median_delay_censored": 3.0,
+       "mean_delay_censored_h40": 2.7767857142857144,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 25,
+       "pre_change_far": 0.022321428571428572
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 27.348214285714285,
+       "mean_delay_censored_ci95": [
+        25.758928571428573,
+        28.696428571428573
+       ],
+       "miss_rate": 0.8839285714285714,
+       "cond_mean_delay": 7.153846153846154,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 36.1875,
+       "miss_rate_h40": 0.8839285714285714,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     }
+    },
+    "node_radio_degradation": {
+     "25": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.2321428571428572,
+       "mean_delay_censored_ci95": [
+        0.8125,
+        1.6785714285714286
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 1.2321428571428572,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 1.2321428571428572,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 47,
+       "pre_change_far": 0.04196428571428571
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 3.3035714285714284,
+       "mean_delay_censored_ci95": [
+        2.9285714285714284,
+        3.669642857142857
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 3.3035714285714284,
+       "median_delay_censored": 3.0,
+       "mean_delay_censored_h40": 3.3035714285714284,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 63,
+       "pre_change_far": 0.05625
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 16.160714285714285,
+       "mean_delay_censored_ci95": [
+        13.874776785714285,
+        18.571875
+       ],
+       "miss_rate": 0.3482142857142857,
+       "cond_mean_delay": 8.767123287671232,
+       "median_delay_censored": 17.0,
+       "mean_delay_censored_h40": 19.642857142857142,
+       "miss_rate_h40": 0.3482142857142857,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "50": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.8839285714285714,
+       "mean_delay_censored_ci95": [
+        1.4285714285714286,
+        2.5892857142857144
+       ],
+       "miss_rate": 0.008928571428571397,
+       "cond_mean_delay": 1.6306306306306306,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 1.9732142857142858,
+       "miss_rate_h40": 0.008928571428571397,
+       "pre_change_false_alarms": 22,
+       "pre_change_far": 0.019642857142857142
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 3.625,
+       "mean_delay_censored_ci95": [
+        3.25,
+        4.0
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 3.625,
+       "median_delay_censored": 3.0,
+       "mean_delay_censored_h40": 3.625,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 37,
+       "pre_change_far": 0.033035714285714286
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 16.160714285714285,
+       "mean_delay_censored_ci95": [
+        13.874776785714285,
+        18.571875
+       ],
+       "miss_rate": 0.3482142857142857,
+       "cond_mean_delay": 8.767123287671232,
+       "median_delay_censored": 17.0,
+       "mean_delay_censored_h40": 19.642857142857142,
+       "miss_rate_h40": 0.3482142857142857,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "100": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 3.0,
+       "mean_delay_censored_ci95": [
+        2.7142857142857144,
+        3.3035714285714284
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 3.0,
+       "median_delay_censored": 3.0,
+       "mean_delay_censored_h40": 3.0,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 11,
+       "pre_change_far": 0.009821428571428571
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 4.678571428571429,
+       "mean_delay_censored_ci95": [
+        4.303571428571429,
+        5.071428571428571
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 4.678571428571429,
+       "median_delay_censored": 5.0,
+       "mean_delay_censored_h40": 4.678571428571429,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 25,
+       "pre_change_far": 0.022321428571428572
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 27.348214285714285,
+       "mean_delay_censored_ci95": [
+        25.758928571428573,
+        28.696428571428573
+       ],
+       "miss_rate": 0.8839285714285714,
+       "cond_mean_delay": 7.153846153846154,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 36.1875,
+       "miss_rate_h40": 0.8839285714285714,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     }
+    },
+    "node_crash_1node": {
+     "25": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 12.080357142857142,
+       "mean_delay_censored_ci95": [
+        10.06205357142857,
+        14.116294642857142
+       ],
+       "miss_rate": 0.2142857142857143,
+       "cond_mean_delay": 7.193181818181818,
+       "median_delay_censored": 8.0,
+       "mean_delay_censored_h40": 14.223214285714286,
+       "miss_rate_h40": 0.2142857142857143,
+       "pre_change_false_alarms": 47,
+       "pre_change_far": 0.04196428571428571
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 12.491071428571429,
+       "mean_delay_censored_ci95": [
+        11.008928571428571,
+        14.027008928571426
+       ],
+       "miss_rate": 0.044642857142857095,
+       "cond_mean_delay": 11.672897196261681,
+       "median_delay_censored": 11.5,
+       "mean_delay_censored_h40": 12.9375,
+       "miss_rate_h40": 0.044642857142857095,
+       "pre_change_false_alarms": 63,
+       "pre_change_far": 0.05625
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.026785714285714284,
+       "mean_delay_censored_ci95": [
+        0.0,
+        0.08035714285714286
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.026785714285714284,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.026785714285714284,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "50": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 24.651785714285715,
+       "mean_delay_censored_ci95": [
+        22.793973214285714,
+        26.446651785714288
+       ],
+       "miss_rate": 0.7321428571428572,
+       "cond_mean_delay": 10.033333333333333,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 31.973214285714285,
+       "miss_rate_h40": 0.7321428571428572,
+       "pre_change_false_alarms": 22,
+       "pre_change_far": 0.019642857142857142
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 16.303571428571427,
+       "mean_delay_censored_ci95": [
+        14.472544642857144,
+        18.178571428571427
+       ],
+       "miss_rate": 0.2142857142857143,
+       "cond_mean_delay": 12.568181818181818,
+       "median_delay_censored": 15.0,
+       "mean_delay_censored_h40": 18.446428571428573,
+       "miss_rate_h40": 0.2142857142857143,
+       "pre_change_false_alarms": 37,
+       "pre_change_far": 0.033035714285714286
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 0.026785714285714284,
+       "mean_delay_censored_ci95": [
+        0.0,
+        0.08035714285714286
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 0.026785714285714284,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 0.026785714285714284,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "100": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 27.821428571428573,
+       "mean_delay_censored_ci95": [
+        26.436830357142856,
+        28.964285714285715
+       ],
+       "miss_rate": 0.8928571428571429,
+       "cond_mean_delay": 9.666666666666666,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 36.75,
+       "miss_rate_h40": 0.8928571428571429,
+       "pre_change_false_alarms": 11,
+       "pre_change_far": 0.009821428571428571
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 19.392857142857142,
+       "mean_delay_censored_ci95": [
+        17.607142857142858,
+        21.24129464285714
+       ],
+       "miss_rate": 0.3303571428571429,
+       "cond_mean_delay": 14.16,
+       "median_delay_censored": 21.0,
+       "mean_delay_censored_h40": 22.696428571428573,
+       "miss_rate_h40": 0.3303571428571429,
+       "pre_change_false_alarms": 25,
+       "pre_change_far": 0.022321428571428572
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 22.339285714285715,
+       "mean_delay_censored_ci95": [
+        20.017410714285713,
+        24.491517857142853
+       ],
+       "miss_rate": 0.6875,
+       "cond_mean_delay": 5.485714285714286,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 29.214285714285715,
+       "miss_rate_h40": 0.6875,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     }
+    },
+    "link_degradation_10pct": {
+     "25": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.1964285714285716,
+       "mean_delay_censored_ci95": [
+        1.6872767857142856,
+        2.7589285714285716
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.1964285714285716,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 2.1964285714285716,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 47,
+       "pre_change_far": 0.04196428571428571
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 7.821428571428571,
+       "mean_delay_censored_ci95": [
+        7.026785714285714,
+        8.651785714285714
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 7.821428571428571,
+       "median_delay_censored": 8.0,
+       "mean_delay_censored_h40": 7.821428571428571,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 63,
+       "pre_change_far": 0.05625
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 16.160714285714285,
+       "mean_delay_censored_ci95": [
+        13.874776785714285,
+        18.571875
+       ],
+       "miss_rate": 0.3482142857142857,
+       "cond_mean_delay": 8.767123287671232,
+       "median_delay_censored": 17.0,
+       "mean_delay_censored_h40": 19.642857142857142,
+       "miss_rate_h40": 0.3482142857142857,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "50": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 8.133928571428571,
+       "mean_delay_censored_ci95": [
+        6.580133928571429,
+        9.839508928571426
+       ],
+       "miss_rate": 0.1160714285714286,
+       "cond_mean_delay": 5.262626262626263,
+       "median_delay_censored": 4.0,
+       "mean_delay_censored_h40": 9.294642857142858,
+       "miss_rate_h40": 0.1160714285714286,
+       "pre_change_false_alarms": 22,
+       "pre_change_far": 0.019642857142857142
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 10.446428571428571,
+       "mean_delay_censored_ci95": [
+        9.339285714285714,
+        11.553794642857142
+       ],
+       "miss_rate": 0.008928571428571397,
+       "cond_mean_delay": 10.27027027027027,
+       "median_delay_censored": 10.0,
+       "mean_delay_censored_h40": 10.535714285714286,
+       "miss_rate_h40": 0.008928571428571397,
+       "pre_change_false_alarms": 37,
+       "pre_change_far": 0.033035714285714286
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 16.160714285714285,
+       "mean_delay_censored_ci95": [
+        13.874776785714285,
+        18.571875
+       ],
+       "miss_rate": 0.3482142857142857,
+       "cond_mean_delay": 8.767123287671232,
+       "median_delay_censored": 17.0,
+       "mean_delay_censored_h40": 19.642857142857142,
+       "miss_rate_h40": 0.3482142857142857,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "100": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 21.794642857142858,
+       "mean_delay_censored_ci95": [
+        19.723214285714285,
+        23.705580357142857
+       ],
+       "miss_rate": 0.5892857142857143,
+       "cond_mean_delay": 10.021739130434783,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 27.6875,
+       "miss_rate_h40": 0.5892857142857143,
+       "pre_change_false_alarms": 11,
+       "pre_change_far": 0.009821428571428571
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 13.276785714285714,
+       "mean_delay_censored_ci95": [
+        11.874776785714285,
+        14.714285714285714
+       ],
+       "miss_rate": 0.017857142857142905,
+       "cond_mean_delay": 12.972727272727273,
+       "median_delay_censored": 13.0,
+       "mean_delay_censored_h40": 13.455357142857142,
+       "miss_rate_h40": 0.017857142857142905,
+       "pre_change_false_alarms": 25,
+       "pre_change_far": 0.022321428571428572
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 27.348214285714285,
+       "mean_delay_censored_ci95": [
+        25.758928571428573,
+        28.696428571428573
+       ],
+       "miss_rate": 0.8839285714285714,
+       "cond_mean_delay": 7.153846153846154,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 36.1875,
+       "miss_rate_h40": 0.8839285714285714,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     }
+    },
+    "prr_attenuation_0.85": {
+     "25": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 1.7321428571428572,
+       "mean_delay_censored_ci95": [
+        0.9821428571428571,
+        2.6785714285714284
+       ],
+       "miss_rate": 0.017857142857142905,
+       "cond_mean_delay": 1.2181818181818183,
+       "median_delay_censored": 0.0,
+       "mean_delay_censored_h40": 1.9107142857142858,
+       "miss_rate_h40": 0.017857142857142905,
+       "pre_change_false_alarms": 47,
+       "pre_change_far": 0.04196428571428571
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.9017857142857144,
+       "mean_delay_censored_ci95": [
+        2.5267857142857144,
+        3.294642857142857
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.9017857142857144,
+       "median_delay_censored": 3.0,
+       "mean_delay_censored_h40": 2.9017857142857144,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 63,
+       "pre_change_far": 0.05625
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 16.160714285714285,
+       "mean_delay_censored_ci95": [
+        13.874776785714285,
+        18.571875
+       ],
+       "miss_rate": 0.3482142857142857,
+       "cond_mean_delay": 8.767123287671232,
+       "median_delay_censored": 17.0,
+       "mean_delay_censored_h40": 19.642857142857142,
+       "miss_rate_h40": 0.3482142857142857,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "50": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.044642857142857,
+       "mean_delay_censored_ci95": [
+        1.2946428571428572,
+        3.0453124999999965
+       ],
+       "miss_rate": 0.0267857142857143,
+       "cond_mean_delay": 1.275229357798165,
+       "median_delay_censored": 1.0,
+       "mean_delay_censored_h40": 2.3125,
+       "miss_rate_h40": 0.0267857142857143,
+       "pre_change_false_alarms": 22,
+       "pre_change_far": 0.019642857142857142
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 3.205357142857143,
+       "mean_delay_censored_ci95": [
+        2.8482142857142856,
+        3.5625
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 3.205357142857143,
+       "median_delay_censored": 3.0,
+       "mean_delay_censored_h40": 3.205357142857143,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 37,
+       "pre_change_far": 0.033035714285714286
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 16.160714285714285,
+       "mean_delay_censored_ci95": [
+        13.874776785714285,
+        18.571875
+       ],
+       "miss_rate": 0.3482142857142857,
+       "cond_mean_delay": 8.767123287671232,
+       "median_delay_censored": 17.0,
+       "mean_delay_censored_h40": 19.642857142857142,
+       "miss_rate_h40": 0.3482142857142857,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "100": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 2.3125,
+       "mean_delay_censored_ci95": [
+        2.1875,
+        2.4642857142857144
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 2.3125,
+       "median_delay_censored": 2.0,
+       "mean_delay_censored_h40": 2.3125,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 11,
+       "pre_change_far": 0.009821428571428571
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 3.482142857142857,
+       "mean_delay_censored_ci95": [
+        3.125,
+        3.8482142857142856
+       ],
+       "miss_rate": 0.0,
+       "cond_mean_delay": 3.482142857142857,
+       "median_delay_censored": 4.0,
+       "mean_delay_censored_h40": 3.482142857142857,
+       "miss_rate_h40": 0.0,
+       "pre_change_false_alarms": 25,
+       "pre_change_far": 0.022321428571428572
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 27.348214285714285,
+       "mean_delay_censored_ci95": [
+        25.758928571428573,
+        28.696428571428573
+       ],
+       "miss_rate": 0.8839285714285714,
+       "cond_mean_delay": 7.153846153846154,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 36.1875,
+       "miss_rate_h40": 0.8839285714285714,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     }
+    },
+    "node_radio_degradation_1node": {
+     "25": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 12.160714285714286,
+       "mean_delay_censored_ci95": [
+        10.035491071428572,
+        14.357142857142858
+       ],
+       "miss_rate": 0.2142857142857143,
+       "cond_mean_delay": 7.295454545454546,
+       "median_delay_censored": 7.0,
+       "mean_delay_censored_h40": 14.303571428571429,
+       "miss_rate_h40": 0.2142857142857143,
+       "pre_change_false_alarms": 47,
+       "pre_change_far": 0.04196428571428571
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 10.151785714285714,
+       "mean_delay_censored_ci95": [
+        9.062276785714285,
+        11.277008928571426
+       ],
+       "miss_rate": 0.008928571428571397,
+       "cond_mean_delay": 9.972972972972974,
+       "median_delay_censored": 9.0,
+       "mean_delay_censored_h40": 10.241071428571429,
+       "miss_rate_h40": 0.008928571428571397,
+       "pre_change_false_alarms": 63,
+       "pre_change_far": 0.05625
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 16.160714285714285,
+       "mean_delay_censored_ci95": [
+        13.874776785714285,
+        18.571875
+       ],
+       "miss_rate": 0.3482142857142857,
+       "cond_mean_delay": 8.767123287671232,
+       "median_delay_censored": 17.0,
+       "mean_delay_censored_h40": 19.642857142857142,
+       "miss_rate_h40": 0.3482142857142857,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "50": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 24.508928571428573,
+       "mean_delay_censored_ci95": [
+        22.651785714285715,
+        26.232142857142858
+       ],
+       "miss_rate": 0.7410714285714286,
+       "cond_mean_delay": 8.793103448275861,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 31.919642857142858,
+       "miss_rate_h40": 0.7410714285714286,
+       "pre_change_false_alarms": 22,
+       "pre_change_far": 0.019642857142857142
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 14.982142857142858,
+       "mean_delay_censored_ci95": [
+        13.240401785714287,
+        16.634151785714288
+       ],
+       "miss_rate": 0.1160714285714286,
+       "cond_mean_delay": 13.01010101010101,
+       "median_delay_censored": 15.5,
+       "mean_delay_censored_h40": 16.142857142857142,
+       "miss_rate_h40": 0.1160714285714286,
+       "pre_change_false_alarms": 37,
+       "pre_change_far": 0.033035714285714286
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 16.160714285714285,
+       "mean_delay_censored_ci95": [
+        13.874776785714285,
+        18.571875
+       ],
+       "miss_rate": 0.3482142857142857,
+       "cond_mean_delay": 8.767123287671232,
+       "median_delay_censored": 17.0,
+       "mean_delay_censored_h40": 19.642857142857142,
+       "miss_rate_h40": 0.3482142857142857,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     },
+     "100": {
+      "Tri-track OR": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 28.1875,
+       "mean_delay_censored_ci95": [
+        26.857142857142858,
+        29.205357142857142
+       ],
+       "miss_rate": 0.9107142857142857,
+       "cond_mean_delay": 9.7,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 37.294642857142854,
+       "miss_rate_h40": 0.9107142857142857,
+       "pre_change_false_alarms": 11,
+       "pre_change_far": 0.009821428571428571
+      },
+      "Hybrid": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 18.6875,
+       "mean_delay_censored_ci95": [
+        16.856919642857143,
+        20.410714285714285
+       ],
+       "miss_rate": 0.2678571428571429,
+       "cond_mean_delay": 14.548780487804878,
+       "median_delay_censored": 19.0,
+       "mean_delay_censored_h40": 21.366071428571427,
+       "miss_rate_h40": 0.2678571428571429,
+       "pre_change_false_alarms": 25,
+       "pre_change_far": 0.022321428571428572
+      },
+      "Missing-node counter": {
+       "n_episodes": 112,
+       "post_change_horizon": 30,
+       "mean_delay_censored": 27.348214285714285,
+       "mean_delay_censored_ci95": [
+        25.758928571428573,
+        28.696428571428573
+       ],
+       "miss_rate": 0.8839285714285714,
+       "cond_mean_delay": 7.153846153846154,
+       "median_delay_censored": 30.0,
+       "mean_delay_censored_h40": 36.1875,
+       "miss_rate_h40": 0.8839285714285714,
+       "pre_change_false_alarms": 0,
+       "pre_change_far": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ "intel": {
+  "validation": {
+   "200": {
+    "Tri-track OR": {
+     "alarms": 25,
+     "active_steps": 8100,
+     "arl0": 324.0,
+     "arl0_censored": false,
+     "arl0_lower_bound_garwood": null,
+     "arl0_ci_garwood": [
+      219.48286116302558,
+      500.65883464336537
+     ],
+     "arl0_ci_boot": [
+      213.1578947368421,
+      623.0769230769231
+     ]
+    },
+    "Hybrid": {
+     "alarms": 30,
+     "active_steps": 8100,
+     "arl0": 270.0,
+     "arl0_censored": false,
+     "arl0_lower_bound_garwood": null,
+     "arl0_ci_garwood": [
+      189.13361800656196,
+      400.18034751996237
+     ],
+     "arl0_ci_boot": [
+      176.08695652173913,
+      506.25
+     ]
+    },
+    "Missing-node counter": {
+     "alarms": 0,
+     "active_steps": 8100,
+     "arl0": null,
+     "arl0_censored": true,
+     "arl0_lower_bound_garwood": 2195.7887485227166,
+     "arl0_ci_garwood": [
+      2195.7887485227166,
+      null
+     ],
+     "arl0_ci_boot": [
+      null,
+      null
+     ]
+    }
+   },
+   "1000": {
+    "Tri-track OR": {
+     "alarms": 4,
+     "active_steps": 8100,
+     "arl0": 2025.0,
+     "arl0_censored": false,
+     "arl0_lower_bound_garwood": null,
+     "arl0_ci_garwood": [
+      790.8929226432462,
+      7432.11060376086
+     ],
+     "arl0_ci_boot": [
+      1012.5,
+      8100.0
+     ]
+    },
+    "Hybrid": {
+     "alarms": 4,
+     "active_steps": 8100,
+     "arl0": 2025.0,
+     "arl0_censored": false,
+     "arl0_lower_bound_garwood": null,
+     "arl0_ci_garwood": [
+      790.8929226432462,
+      7432.11060376086
+     ],
+     "arl0_ci_boot": [
+      900.0,
+      null
+     ]
+    },
+    "Missing-node counter": {
+     "alarms": 0,
+     "active_steps": 8100,
+     "arl0": null,
+     "arl0_censored": true,
+     "arl0_lower_bound_garwood": 2195.7887485227166,
+     "arl0_ci_garwood": [
+      2195.7887485227166,
+      null
+     ],
+     "arl0_ci_boot": [
+      null,
+      null
+     ]
+    }
+   }
+  },
+  "injected": {
+   "node_crash": {
+    "200": {
+     "Tri-track OR": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 5.75,
+      "mean_delay_censored_ci95": [
+       3.8875,
+       8.900624999999996
+      ],
+      "miss_rate": 0.012499999999999956,
+      "cond_mean_delay": 4.556962025316456,
+      "median_delay_censored": 5.0,
+      "mean_delay_censored_h40": 4.95,
+      "miss_rate_h40": 0.025000000000000022,
+      "pre_change_false_alarms": 52,
+      "pre_change_far": 0.003611111111111111
+     },
+     "Hybrid": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 5.55,
+      "mean_delay_censored_ci95": [
+       5.0875,
+       6.025
+      ],
+      "miss_rate": 0.0,
+      "cond_mean_delay": 5.55,
+      "median_delay_censored": 5.5,
+      "mean_delay_censored_h40": 5.55,
+      "miss_rate_h40": 0.0,
+      "pre_change_false_alarms": 43,
+      "pre_change_far": 0.0029861111111111113
+     },
+     "Missing-node counter": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 0.0,
+      "mean_delay_censored_ci95": [
+       0.0,
+       0.0
+      ],
+      "miss_rate": 0.0,
+      "cond_mean_delay": 0.0,
+      "median_delay_censored": 0.0,
+      "mean_delay_censored_h40": 0.0,
+      "miss_rate_h40": 0.0,
+      "pre_change_false_alarms": 0,
+      "pre_change_far": 0.0
+     }
+    },
+    "1000": {
+     "Tri-track OR": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 78.9,
+      "mean_delay_censored_ci95": [
+       70.9375,
+       86.925625
+      ],
+      "miss_rate": 0.75,
+      "cond_mean_delay": 15.6,
+      "median_delay_censored": 100.0,
+      "mean_delay_censored_h40": 33.3625,
+      "miss_rate_h40": 0.7875,
+      "pre_change_false_alarms": 3,
+      "pre_change_far": 0.00020833333333333335
+     },
+     "Hybrid": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 8.5125,
+      "mean_delay_censored_ci95": [
+       7.8625,
+       9.112812499999999
+      ],
+      "miss_rate": 0.0,
+      "cond_mean_delay": 8.5125,
+      "median_delay_censored": 8.0,
+      "mean_delay_censored_h40": 8.5125,
+      "miss_rate_h40": 0.0,
+      "pre_change_false_alarms": 10,
+      "pre_change_far": 0.0006944444444444445
+     },
+     "Missing-node counter": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 0.0,
+      "mean_delay_censored_ci95": [
+       0.0,
+       0.0
+      ],
+      "miss_rate": 0.0,
+      "cond_mean_delay": 0.0,
+      "median_delay_censored": 0.0,
+      "mean_delay_censored_h40": 0.0,
+      "miss_rate_h40": 0.0,
+      "pre_change_false_alarms": 0,
+      "pre_change_far": 0.0
+     }
+    }
+   },
+   "link_degradation": {
+    "200": {
+     "Tri-track OR": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 0.9,
+      "mean_delay_censored_ci95": [
+       0.225,
+       2.1125
+      ],
+      "miss_rate": 0.0,
+      "cond_mean_delay": 0.9,
+      "median_delay_censored": 0.0,
+      "mean_delay_censored_h40": 0.9,
+      "miss_rate_h40": 0.0,
+      "pre_change_false_alarms": 52,
+      "pre_change_far": 0.003611111111111111
+     },
+     "Hybrid": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 0.575,
+      "mean_delay_censored_ci95": [
+       0.45,
+       0.7
+      ],
+      "miss_rate": 0.0,
+      "cond_mean_delay": 0.575,
+      "median_delay_censored": 1.0,
+      "mean_delay_censored_h40": 0.575,
+      "miss_rate_h40": 0.0,
+      "pre_change_false_alarms": 43,
+      "pre_change_far": 0.0029861111111111113
+     },
+     "Missing-node counter": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 100.0,
+      "mean_delay_censored_ci95": [
+       100.0,
+       100.0
+      ],
+      "miss_rate": 1.0,
+      "cond_mean_delay": null,
+      "median_delay_censored": 100.0,
+      "mean_delay_censored_h40": 40.0,
+      "miss_rate_h40": 1.0,
+      "pre_change_false_alarms": 0,
+      "pre_change_far": 0.0
+     }
+    },
+    "1000": {
+     "Tri-track OR": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 0.575,
+      "mean_delay_censored_ci95": [
+       0.45,
+       0.7
+      ],
+      "miss_rate": 0.0,
+      "cond_mean_delay": 0.575,
+      "median_delay_censored": 1.0,
+      "mean_delay_censored_h40": 0.575,
+      "miss_rate_h40": 0.0,
+      "pre_change_false_alarms": 3,
+      "pre_change_far": 0.00020833333333333335
+     },
+     "Hybrid": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 0.6875,
+      "mean_delay_censored_ci95": [
+       0.5625,
+       0.825
+      ],
+      "miss_rate": 0.0,
+      "cond_mean_delay": 0.6875,
+      "median_delay_censored": 1.0,
+      "mean_delay_censored_h40": 0.6875,
+      "miss_rate_h40": 0.0,
+      "pre_change_false_alarms": 10,
+      "pre_change_far": 0.0006944444444444445
+     },
+     "Missing-node counter": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 100.0,
+      "mean_delay_censored_ci95": [
+       100.0,
+       100.0
+      ],
+      "miss_rate": 1.0,
+      "cond_mean_delay": null,
+      "median_delay_censored": 100.0,
+      "mean_delay_censored_h40": 40.0,
+      "miss_rate_h40": 1.0,
+      "pre_change_false_alarms": 0,
+      "pre_change_far": 0.0
+     }
+    }
+   },
+   "partition": {
+    "200": {
+     "Tri-track OR": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 0.35,
+      "mean_delay_censored_ci95": [
+       0.0125,
+       0.825
+      ],
+      "miss_rate": 0.0,
+      "cond_mean_delay": 0.35,
+      "median_delay_censored": 0.0,
+      "mean_delay_censored_h40": 0.35,
+      "miss_rate_h40": 0.0,
+      "pre_change_false_alarms": 52,
+      "pre_change_far": 0.003611111111111111
+     },
+     "Hybrid": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 0.05,
+      "mean_delay_censored_ci95": [
+       0.0125,
+       0.1
+      ],
+      "miss_rate": 0.0,
+      "cond_mean_delay": 0.05,
+      "median_delay_censored": 0.0,
+      "mean_delay_censored_h40": 0.05,
+      "miss_rate_h40": 0.0,
+      "pre_change_false_alarms": 43,
+      "pre_change_far": 0.0029861111111111113
+     },
+     "Missing-node counter": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 100.0,
+      "mean_delay_censored_ci95": [
+       100.0,
+       100.0
+      ],
+      "miss_rate": 1.0,
+      "cond_mean_delay": null,
+      "median_delay_censored": 100.0,
+      "mean_delay_censored_h40": 40.0,
+      "miss_rate_h40": 1.0,
+      "pre_change_false_alarms": 0,
+      "pre_change_far": 0.0
+     }
+    },
+    "1000": {
+     "Tri-track OR": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 0.05,
+      "mean_delay_censored_ci95": [
+       0.0125,
+       0.1
+      ],
+      "miss_rate": 0.0,
+      "cond_mean_delay": 0.05,
+      "median_delay_censored": 0.0,
+      "mean_delay_censored_h40": 0.05,
+      "miss_rate_h40": 0.0,
+      "pre_change_false_alarms": 3,
+      "pre_change_far": 0.00020833333333333335
+     },
+     "Hybrid": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 0.075,
+      "mean_delay_censored_ci95": [
+       0.025,
+       0.1375
+      ],
+      "miss_rate": 0.0,
+      "cond_mean_delay": 0.075,
+      "median_delay_censored": 0.0,
+      "mean_delay_censored_h40": 0.075,
+      "miss_rate_h40": 0.0,
+      "pre_change_false_alarms": 10,
+      "pre_change_far": 0.0006944444444444445
+     },
+     "Missing-node counter": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 100.0,
+      "mean_delay_censored_ci95": [
+       100.0,
+       100.0
+      ],
+      "miss_rate": 1.0,
+      "cond_mean_delay": null,
+      "median_delay_censored": 100.0,
+      "mean_delay_censored_h40": 40.0,
+      "miss_rate_h40": 1.0,
+      "pre_change_false_alarms": 0,
+      "pre_change_far": 0.0
+     }
+    }
+   },
+   "telemetry_drift": {
+    "200": {
+     "Tri-track OR": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 12.45,
+      "mean_delay_censored_ci95": [
+       11.95,
+       12.8625
+      ],
+      "miss_rate": 0.0,
+      "cond_mean_delay": 12.45,
+      "median_delay_censored": 13.0,
+      "mean_delay_censored_h40": 12.45,
+      "miss_rate_h40": 0.0,
+      "pre_change_false_alarms": 52,
+      "pre_change_far": 0.003611111111111111
+     },
+     "Hybrid": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 6.6625,
+      "mean_delay_censored_ci95": [
+       6.3375,
+       6.9875
+      ],
+      "miss_rate": 0.0,
+      "cond_mean_delay": 6.6625,
+      "median_delay_censored": 7.0,
+      "mean_delay_censored_h40": 6.6625,
+      "miss_rate_h40": 0.0,
+      "pre_change_false_alarms": 43,
+      "pre_change_far": 0.0029861111111111113
+     },
+     "Missing-node counter": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 100.0,
+      "mean_delay_censored_ci95": [
+       100.0,
+       100.0
+      ],
+      "miss_rate": 1.0,
+      "cond_mean_delay": null,
+      "median_delay_censored": 100.0,
+      "mean_delay_censored_h40": 40.0,
+      "miss_rate_h40": 1.0,
+      "pre_change_false_alarms": 0,
+      "pre_change_far": 0.0
+     }
+    },
+    "1000": {
+     "Tri-track OR": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 31.525,
+      "mean_delay_censored_ci95": [
+       31.075,
+       31.9753125
+      ],
+      "miss_rate": 0.0,
+      "cond_mean_delay": 31.525,
+      "median_delay_censored": 33.0,
+      "mean_delay_censored_h40": 31.525,
+      "miss_rate_h40": 0.0,
+      "pre_change_false_alarms": 3,
+      "pre_change_far": 0.00020833333333333335
+     },
+     "Hybrid": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 8.0375,
+      "mean_delay_censored_ci95": [
+       7.7875,
+       8.275
+      ],
+      "miss_rate": 0.0,
+      "cond_mean_delay": 8.0375,
+      "median_delay_censored": 8.0,
+      "mean_delay_censored_h40": 8.0375,
+      "miss_rate_h40": 0.0,
+      "pre_change_false_alarms": 10,
+      "pre_change_far": 0.0006944444444444445
+     },
+     "Missing-node counter": {
+      "n_episodes": 80,
+      "post_change_horizon": 100,
+      "mean_delay_censored": 100.0,
+      "mean_delay_censored_ci95": [
+       100.0,
+       100.0
+      ],
+      "miss_rate": 1.0,
+      "cond_mean_delay": null,
+      "median_delay_censored": 100.0,
+      "mean_delay_censored_h40": 40.0,
+      "miss_rate_h40": 1.0,
+      "pre_change_false_alarms": 0,
+      "pre_change_far": 0.0
+     }
+    }
+   }
+  },
+  "real_events": {
+   "n_mote_losses": 34,
+   "n_sensor_onsets": 51,
+   "methods": {
+    "200": {
+     "Tri-track OR": {
+      "mote_loss_hit_1h": 0.8235294117647058,
+      "mote_loss_chance": 0.807267839395188,
+      "sensor_onset_hit_1h": 0.45098039215686275,
+      "sensor_onset_chance": 0.44373094416256115,
+      "alarms_per_day_days_0_9": 2.25,
+      "first_flagged_day": 12,
+      "daily_alarms": [
+       2,
+       0,
+       4,
+       4,
+       2,
+       3,
+       1,
+       2,
+       2,
+       1,
+       0,
+       2,
+       8,
+       5,
+       8,
+       1,
+       4,
+       11,
+       3,
+       32,
+       12,
+       9,
+       1,
+       51,
+       8,
+       43,
+       62,
+       65,
+       65,
+       52,
+       59,
+       66,
+       65,
+       66,
+       29
+      ]
+     },
+     "Hybrid": {
+      "mote_loss_hit_1h": 0.8529411764705882,
+      "mote_loss_chance": 0.8199948120028575,
+      "sensor_onset_hit_1h": 0.6078431372549019,
+      "sensor_onset_chance": 0.6219923887500506,
+      "alarms_per_day_days_0_9": 2.5,
+      "first_flagged_day": 17,
+      "daily_alarms": [
+       8,
+       5,
+       0,
+       7,
+       8,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       5,
+       3,
+       0,
+       0,
+       0,
+       2,
+       15,
+       3,
+       28,
+       3,
+       11,
+       10,
+       47,
+       20,
+       38,
+       63,
+       63,
+       58,
+       39,
+       55,
+       66,
+       65,
+       66,
+       25
+      ]
+     },
+     "Missing-node counter": {
+      "mote_loss_hit_1h": 0.8235294117647058,
+      "mote_loss_chance": 0.6778219832703654,
+      "sensor_onset_hit_1h": 0.49019607843137253,
+      "sensor_onset_chance": 0.5206211764946487,
+      "alarms_per_day_days_0_9": 1.625,
+      "first_flagged_day": 12,
+      "daily_alarms": [
+       5,
+       2,
+       0,
+       3,
+       3,
+       1,
+       4,
+       0,
+       0,
+       0,
+       0,
+       3,
+       12,
+       1,
+       0,
+       1,
+       5,
+       12,
+       0,
+       27,
+       10,
+       8,
+       17,
+       56,
+       2,
+       50,
+       55,
+       56,
+       58,
+       40,
+       44,
+       51,
+       43,
+       15,
+       2
+      ]
+     }
+    },
+    "1000": {
+     "Tri-track OR": {
+      "mote_loss_hit_1h": 0.7941176470588235,
+      "mote_loss_chance": 0.7643164515842295,
+      "sensor_onset_hit_1h": 0.3333333333333333,
+      "sensor_onset_chance": 0.30517652257328154,
+      "alarms_per_day_days_0_9": 0.25,
+      "first_flagged_day": 11,
+      "daily_alarms": [
+       3,
+       0,
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       2,
+       2,
+       0,
+       0,
+       0,
+       2,
+       9,
+       0,
+       27,
+       0,
+       5,
+       0,
+       38,
+       5,
+       26,
+       62,
+       63,
+       57,
+       33,
+       53,
+       66,
+       65,
+       66,
+       17
+      ]
+     },
+     "Hybrid": {
+      "mote_loss_hit_1h": 0.7941176470588235,
+      "mote_loss_chance": 0.8018402780138734,
+      "sensor_onset_hit_1h": 0.45098039215686275,
+      "sensor_onset_chance": 0.49940439898008737,
+      "alarms_per_day_days_0_9": 0.5,
+      "first_flagged_day": 11,
+      "daily_alarms": [
+       3,
+       0,
+       0,
+       1,
+       3,
+       0,
+       0,
+       0,
+       0,
+       0,
+       3,
+       4,
+       3,
+       0,
+       0,
+       0,
+       2,
+       12,
+       2,
+       26,
+       3,
+       4,
+       10,
+       42,
+       11,
+       28,
+       61,
+       61,
+       57,
+       36,
+       56,
+       66,
+       65,
+       66,
+       23
+      ]
+     },
+     "Missing-node counter": {
+      "mote_loss_hit_1h": 0.7647058823529411,
+      "mote_loss_chance": 0.5910561500438392,
+      "sensor_onset_hit_1h": 0.45098039215686275,
+      "sensor_onset_chance": 0.45373748777772466,
+      "alarms_per_day_days_0_9": 0.5,
+      "first_flagged_day": 11,
+      "daily_alarms": [
+       2,
+       0,
+       0,
+       1,
+       2,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       3,
+       6,
+       1,
+       0,
+       1,
+       4,
+       8,
+       0,
+       24,
+       2,
+       2,
+       10,
+       51,
+       2,
+       41,
+       49,
+       50,
+       49,
+       36,
+       41,
+       44,
+       30,
+       9,
+       3
+      ]
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,2311 @@
+{
+ "metadata": {
+  "n_tune_per_transition": 60,
+  "tuning_seeds": "700000+1000i (S1), 790000 (S2->S3)",
+  "runtime_min": 10.115675278504689
+ },
+ "learned_mapping": {
+  "Hybrid|S1_nominal|1000": {
+   "node": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.6920914813126932,
+     "conservative": 0.3948824483922074,
+     "aggressive": 0.48474511096264394
+    },
+    "n_tuning_episodes": 179
+   },
+   "link": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.9109357996065108,
+     "conservative": 0.2846584725575369,
+     "aggressive": 0.9513046438576745
+    },
+    "n_tuning_episodes": 61
+   },
+   "reconfig": {
+    "mode": "aggressive",
+    "tuning_sla": {
+     "nominal": 0.43229365121750607,
+     "conservative": 0.24100396931171417,
+     "aggressive": 0.17410317503270648
+    },
+    "n_tuning_episodes": 105
+   },
+   "telemetry": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.9421559274196625,
+     "conservative": 0.9271117372043205,
+     "aggressive": 0.9316319493633328
+    },
+    "n_tuning_episodes": 66
+   }
+  },
+  "Tri-track OR|S1_nominal|1000": {
+   "node": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.6922349549002118,
+     "conservative": 0.395025462574429,
+     "aggressive": 0.48486573985881276
+    },
+    "n_tuning_episodes": 180
+   },
+   "link": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.914152784148852,
+     "conservative": 0.2781840299566587,
+     "aggressive": 0.9630069424708684
+    },
+    "n_tuning_episodes": 60
+   },
+   "reconfig": {
+    "mode": "aggressive",
+    "tuning_sla": {
+     "nominal": 0.3500347206989924,
+     "conservative": 0.1808263875544071,
+     "aggressive": 0.040204861139257746
+    },
+    "n_tuning_episodes": 60
+   },
+   "telemetry": {
+    "mode": "nominal",
+    "tuning_sla": {
+     "nominal": 0.9821701318025589,
+     "conservative": 0.9855243027210235,
+     "aggressive": 0.9888020763794582
+    },
+    "n_tuning_episodes": 60
+   }
+  },
+  "MEWMA|S1_nominal|1000": {
+   "node": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.6922349549002118,
+     "conservative": 0.39513657357957627,
+     "aggressive": 0.4849629609949059
+    },
+    "n_tuning_episodes": 180
+   },
+   "link": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.914152784148852,
+     "conservative": 0.2931006945669651,
+     "aggressive": 0.9474791646003723
+    },
+    "n_tuning_episodes": 60
+   },
+   "reconfig": {
+    "mode": "aggressive",
+    "tuning_sla": {
+     "nominal": 0.4354284594081483,
+     "conservative": 0.24652319289041016,
+     "aggressive": 0.1848427672993462
+    },
+    "n_tuning_episodes": 106
+   },
+   "telemetry": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.9393434276183447,
+     "conservative": 0.9256155283162089,
+     "aggressive": 0.9275820755371542
+    },
+    "n_tuning_episodes": 66
+   }
+  },
+  "Hybrid|S1_nominal|10000": {
+   "node": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.6922349549002118,
+     "conservative": 0.3955046302742428,
+     "aggressive": 0.48490046618713273
+    },
+    "n_tuning_episodes": 180
+   },
+   "link": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.914152784148852,
+     "conservative": 0.2898854186137517,
+     "aggressive": 0.9510069529215495
+    },
+    "n_tuning_episodes": 60
+   },
+   "reconfig": {
+    "mode": "aggressive",
+    "tuning_sla": {
+     "nominal": 0.40977969114807833,
+     "conservative": 0.22952346777778931,
+     "aggressive": 0.1426748063029914
+    },
+    "n_tuning_episodes": 87
+   },
+   "telemetry": {
+    "mode": "nominal",
+    "tuning_sla": {
+     "nominal": 0.9821701318025589,
+     "conservative": 0.985618049899737,
+     "aggressive": 0.9883784780899684
+    },
+    "n_tuning_episodes": 60
+   }
+  },
+  "Tri-track OR|S1_nominal|10000": {
+   "node": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.6922349549002118,
+     "conservative": 0.39614698903428186,
+     "aggressive": 0.4851377348932955
+    },
+    "n_tuning_episodes": 180
+   },
+   "link": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.914152784148852,
+     "conservative": 0.28578472286462786,
+     "aggressive": 0.9551180521647136
+    },
+    "n_tuning_episodes": 60
+   },
+   "reconfig": {
+    "mode": "aggressive",
+    "tuning_sla": {
+     "nominal": 0.3500347206989924,
+     "conservative": 0.1819131943086783,
+     "aggressive": 0.042059028148651124
+    },
+    "n_tuning_episodes": 60
+   },
+   "telemetry": {
+    "mode": "nominal",
+    "tuning_sla": {
+     "nominal": 0.9821701318025589,
+     "conservative": 0.9856249948342641,
+     "aggressive": 0.9883854240179062
+    },
+    "n_tuning_episodes": 60
+   }
+  },
+  "MEWMA|S1_nominal|10000": {
+   "node": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.6922349549002118,
+     "conservative": 0.3955000004834599,
+     "aggressive": 0.4849027808341715
+    },
+    "n_tuning_episodes": 180
+   },
+   "link": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.914152784148852,
+     "conservative": 0.30047222127517065,
+     "aggressive": 0.9388888965050379
+    },
+    "n_tuning_episodes": 60
+   },
+   "reconfig": {
+    "mode": "aggressive",
+    "tuning_sla": {
+     "nominal": 0.4156519591808319,
+     "conservative": 0.24253186303026536,
+     "aggressive": 0.16710539061356994
+    },
+    "n_tuning_episodes": 85
+   },
+   "telemetry": {
+    "mode": "nominal",
+    "tuning_sla": {
+     "nominal": 0.9821701318025589,
+     "conservative": 0.9853854109843572,
+     "aggressive": 0.9864097158114116
+    },
+    "n_tuning_episodes": 60
+   }
+  },
+  "Hybrid|S2_churn|1000": {
+   "link": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.9834064381164417,
+     "conservative": 0.3166483954379433,
+     "aggressive": 0.9874342146672701
+    },
+    "n_tuning_episodes": 57
+   },
+   "reconfig": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.9729167024294535,
+     "conservative": 0.2911805510520935,
+     "aggressive": 0.9930555621782938
+    },
+    "n_tuning_episodes": 3
+   }
+  },
+  "Tri-track OR|S2_churn|1000": {
+   "link": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.9868557155132294,
+     "conservative": 0.325489968613342,
+     "aggressive": 0.9872839561215153
+    },
+    "n_tuning_episodes": 54
+   },
+   "reconfig": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.9915972153345743,
+     "conservative": 0.32531250019868213,
+     "aggressive": 0.9915972153345743
+    },
+    "n_tuning_episodes": 6
+   }
+  },
+  "MEWMA|S2_churn|1000": {
+   "link": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.9834166635166515,
+     "conservative": 0.316897728768262,
+     "aggressive": 0.9874053088101473
+    },
+    "n_tuning_episodes": 55
+   },
+   "reconfig": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.9775833487510681,
+     "conservative": 0.3039166688919067,
+     "aggressive": 0.9911249876022339
+    },
+    "n_tuning_episodes": 5
+   }
+  },
+  "Hybrid|S2_churn|10000": {
+   "link": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.9873611155678245,
+     "conservative": 0.3263929737549202,
+     "aggressive": 0.9876674869481255
+    },
+    "n_tuning_episodes": 51
+   },
+   "reconfig": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.9840740892622206,
+     "conservative": 0.31659722659322953,
+     "aggressive": 0.9879861209127638
+    },
+    "n_tuning_episodes": 9
+   }
+  },
+  "Tri-track OR|S2_churn|10000": {
+   "reconfig": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.9873304311619249,
+     "conservative": 0.3404166649940402,
+     "aggressive": 0.9873304311619249
+    },
+    "n_tuning_episodes": 43
+   },
+   "link": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.9888802096247673,
+     "conservative": 0.3313671890646219,
+     "aggressive": 0.9888802096247673
+    },
+    "n_tuning_episodes": 16
+   }
+  },
+  "MEWMA|S2_churn|10000": {
+   "link": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.9869929270924263,
+     "conservative": 0.3246816053705395,
+     "aggressive": 0.9875393116249228
+    },
+    "n_tuning_episodes": 53
+   },
+   "reconfig": {
+    "mode": "conservative",
+    "tuning_sla": {
+     "nominal": 0.9879761934280396,
+     "conservative": 0.3270535596779415,
+     "aggressive": 0.9890476294926235
+    },
+    "n_tuning_episodes": 7
+   }
+  }
+ },
+ "oracle_mode_per_regime": {
+  "S2_churn": "aggressive",
+  "S3_link_degradation": "conservative",
+  "S4_cascading": "conservative",
+  "S5_reconfig": "aggressive",
+  "S6_compound_churn_link": "conservative",
+  "S7_isodensity_rewiring": "conservative",
+  "S8_telemetry_drift": "nominal"
+ },
+ "tuning_sla_per_regime_and_mode": {
+  "S2_churn": {
+   "nominal": 0.5984652638435364,
+   "conservative": 0.34250345826148987,
+   "aggressive": 0.3026111125946045
+  },
+  "S3_link_degradation": {
+   "nominal": 0.9600867629051208,
+   "conservative": 0.2775520980358124,
+   "aggressive": 0.9877152442932129
+  },
+  "S4_cascading": {
+   "nominal": 0.7116146087646484,
+   "conservative": 0.4137639105319977,
+   "aggressive": 0.5015138983726501
+  },
+  "S5_reconfig": {
+   "nominal": 0.3500347435474396,
+   "conservative": 0.18031945824623108,
+   "aggressive": 0.03931597247719765
+  },
+  "S6_compound_churn_link": {
+   "nominal": 0.7666249871253967,
+   "conservative": 0.42372220754623413,
+   "aggressive": 0.6489201784133911
+  },
+  "S7_isodensity_rewiring": {
+   "nominal": 0.5430243015289307,
+   "conservative": 0.292822927236557,
+   "aggressive": 0.3254757225513458
+  },
+  "S8_telemetry_drift": {
+   "nominal": 0.9821701645851135,
+   "conservative": 0.9854687452316284,
+   "aggressive": 0.9890346527099609
+  }
+ },
+ "loop": {
+  "S1->S2": {
+   "1000": {
+    "Hybrid + diagnosis (learned mapping)": {
+     "sla_post": 0.34732291102409363,
+     "sla_post_ci95": [
+      0.34404367208480835,
+      0.35029658675193787
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.945,
+     "unresolved_share": 0.97,
+     "mean_time_to_right_mode": 194.0
+    },
+    "Hybrid + diagnosis (paper mapping)": {
+     "sla_post": 0.31191250681877136,
+     "sla_post_ci95": [
+      0.3035605251789093,
+      0.31936392188072205
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.005,
+     "mean_time_to_right_mode": 2.0
+    },
+    "Tri-track OR + diagnosis (learned mapping)": {
+     "sla_post": 0.3476291596889496,
+     "sla_post_ci95": [
+      0.34463220834732056,
+      0.35041889548301697
+     ],
+     "unnecessary_interventions_per_episode": 0.01,
+     "wrong_first_repair_share": 0.99,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "MEWMA + diagnosis (learned mapping)": {
+     "sla_post": 0.3469197750091553,
+     "sla_post_ci95": [
+      0.34347471594810486,
+      0.3500992953777313
+     ],
+     "unnecessary_interventions_per_episode": 0.09,
+     "wrong_first_repair_share": 0.93,
+     "unresolved_share": 0.965,
+     "mean_time_to_right_mode": 193.0
+    },
+    "Scalar-conservative (Hybrid alarms)": {
+     "sla_post": 0.34755417704582214,
+     "sla_post_ci95": [
+      0.34458187222480774,
+      0.3503263592720032
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.945,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-aggressive (Hybrid alarms)": {
+     "sla_post": 0.3118687570095062,
+     "sla_post_ci95": [
+      0.3035605251789093,
+      0.31932011246681213
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 1.0
+    },
+    "Scalar-conservative (CUSUM-T3 alarms)": {
+     "sla_post": 0.3520437479019165,
+     "sla_post_ci95": [
+      0.34912800788879395,
+      0.3547700345516205
+     ],
+     "unnecessary_interventions_per_episode": 0.04,
+     "wrong_first_repair_share": 0.975,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-aggressive (CUSUM-T3 alarms)": {
+     "sla_post": 0.3190843462944031,
+     "sla_post_ci95": [
+      0.31125491857528687,
+      0.3262859582901001
+     ],
+     "unnecessary_interventions_per_episode": 0.04,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 5.035
+    },
+    "Hybrid alarms + oracle diagnosis": {
+     "sla_post": 0.312125027179718,
+     "sla_post_ci95": [
+      0.3037348985671997,
+      0.3195337951183319
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 1.18
+    },
+    "Static": {
+     "sla_post": 0.6033781170845032
+    },
+    "Full oracle (best mode on tuning)": {
+     "sla_post": 0.3099614679813385
+    }
+   },
+   "10000": {
+    "Hybrid + diagnosis (learned mapping)": {
+     "sla_post": 0.3490135073661804,
+     "sla_post_ci95": [
+      0.34530991315841675,
+      0.35335323214530945
+     ],
+     "unnecessary_interventions_per_episode": 0.01,
+     "wrong_first_repair_share": 0.985,
+     "unresolved_share": 0.995,
+     "mean_time_to_right_mode": 199.0
+    },
+    "Hybrid + diagnosis (paper mapping)": {
+     "sla_post": 0.3129291832447052,
+     "sla_post_ci95": [
+      0.30464261770248413,
+      0.32037612795829773
+     ],
+     "unnecessary_interventions_per_episode": 0.015,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.01,
+     "mean_time_to_right_mode": 3.44
+    },
+    "Tri-track OR + diagnosis (learned mapping)": {
+     "sla_post": 0.348507285118103,
+     "sla_post_ci95": [
+      0.34550681710243225,
+      0.3512844443321228
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 1.0,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "MEWMA + diagnosis (learned mapping)": {
+     "sla_post": 0.349007248878479,
+     "sla_post_ci95": [
+      0.3453088700771332,
+      0.3533410131931305
+     ],
+     "unnecessary_interventions_per_episode": 0.01,
+     "wrong_first_repair_share": 0.985,
+     "unresolved_share": 0.995,
+     "mean_time_to_right_mode": 199.0
+    },
+    "Scalar-conservative (Hybrid alarms)": {
+     "sla_post": 0.34803542494773865,
+     "sla_post_ci95": [
+      0.3450373709201813,
+      0.35083988308906555
+     ],
+     "unnecessary_interventions_per_episode": 0.015,
+     "wrong_first_repair_share": 0.985,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-aggressive (Hybrid alarms)": {
+     "sla_post": 0.31267812848091125,
+     "sla_post_ci95": [
+      0.3043999969959259,
+      0.32004567980766296
+     ],
+     "unnecessary_interventions_per_episode": 0.015,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 1.44
+    },
+    "Scalar-conservative (CUSUM-T3 alarms)": {
+     "sla_post": 0.3588739335536957,
+     "sla_post_ci95": [
+      0.35599249601364136,
+      0.36158135533332825
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 1.0,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-aggressive (CUSUM-T3 alarms)": {
+     "sla_post": 0.32769376039505005,
+     "sla_post_ci95": [
+      0.3199678957462311,
+      0.3349073529243469
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 10.475
+    },
+    "Hybrid alarms + oracle diagnosis": {
+     "sla_post": 0.31271666288375854,
+     "sla_post_ci95": [
+      0.30443182587623596,
+      0.32010015845298767
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 1.465
+    },
+    "Static": {
+     "sla_post": 0.6033781170845032
+    },
+    "Full oracle (best mode on tuning)": {
+     "sla_post": 0.3099614679813385
+    }
+   }
+  },
+  "S1->S3": {
+   "1000": {
+    "Hybrid + diagnosis (learned mapping)": {
+     "sla_post": 0.3201698064804077,
+     "sla_post_ci95": [
+      0.2991980016231537,
+      0.3428325057029724
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.05,
+     "mean_time_to_right_mode": 20.085
+    },
+    "Hybrid + diagnosis (paper mapping)": {
+     "sla_post": 0.3201698064804077,
+     "sla_post_ci95": [
+      0.2991980016231537,
+      0.3428325057029724
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.05,
+     "mean_time_to_right_mode": 20.085
+    },
+    "Tri-track OR + diagnosis (learned mapping)": {
+     "sla_post": 0.28007498383522034,
+     "sla_post_ci95": [
+      0.27498528361320496,
+      0.2880517542362213
+     ],
+     "unnecessary_interventions_per_episode": 0.005,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.005,
+     "mean_time_to_right_mode": 8.77
+    },
+    "MEWMA + diagnosis (learned mapping)": {
+     "sla_post": 0.32998231053352356,
+     "sla_post_ci95": [
+      0.30999472737312317,
+      0.35187098383903503
+     ],
+     "unnecessary_interventions_per_episode": 0.095,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.05,
+     "mean_time_to_right_mode": 25.155
+    },
+    "Scalar-conservative (Hybrid alarms)": {
+     "sla_post": 0.3067198097705841,
+     "sla_post_ci95": [
+      0.29261916875839233,
+      0.3221476972103119
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 9.565
+    },
+    "Scalar-aggressive (Hybrid alarms)": {
+     "sla_post": 0.9587333798408508,
+     "sla_post_ci95": [
+      0.9571614861488342,
+      0.9603523015975952
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.945,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-conservative (CUSUM-T3 alarms)": {
+     "sla_post": 0.29064998030662537,
+     "sla_post_ci95": [
+      0.28229668736457825,
+      0.30083340406417847
+     ],
+     "unnecessary_interventions_per_episode": 0.035,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 9.66
+    },
+    "Scalar-aggressive (CUSUM-T3 alarms)": {
+     "sla_post": 0.9582312107086182,
+     "sla_post_ci95": [
+      0.9565374255180359,
+      0.9599511623382568
+     ],
+     "unnecessary_interventions_per_episode": 0.035,
+     "wrong_first_repair_share": 0.98,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Hybrid alarms + oracle diagnosis": {
+     "sla_post": 0.2813114523887634,
+     "sla_post_ci95": [
+      0.2791328728199005,
+      0.2834897041320801
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 10.28
+    },
+    "Static": {
+     "sla_post": 0.9134229421615601
+    },
+    "Full oracle (best mode on tuning)": {
+     "sla_post": 0.2669958174228668
+    }
+   },
+   "10000": {
+    "Hybrid + diagnosis (learned mapping)": {
+     "sla_post": 0.29871249198913574,
+     "sla_post_ci95": [
+      0.28794431686401367,
+      0.3121111989021301
+     ],
+     "unnecessary_interventions_per_episode": 0.01,
+     "wrong_first_repair_share": 0.005,
+     "unresolved_share": 0.015,
+     "mean_time_to_right_mode": 16.795
+    },
+    "Hybrid + diagnosis (paper mapping)": {
+     "sla_post": 0.29871249198913574,
+     "sla_post_ci95": [
+      0.28794431686401367,
+      0.3121111989021301
+     ],
+     "unnecessary_interventions_per_episode": 0.01,
+     "wrong_first_repair_share": 0.005,
+     "unresolved_share": 0.015,
+     "mean_time_to_right_mode": 16.795
+    },
+    "Tri-track OR + diagnosis (learned mapping)": {
+     "sla_post": 0.28372082114219666,
+     "sla_post_ci95": [
+      0.2814832329750061,
+      0.28601038455963135
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 11.565
+    },
+    "MEWMA + diagnosis (learned mapping)": {
+     "sla_post": 0.30849581956863403,
+     "sla_post_ci95": [
+      0.2980739176273346,
+      0.32192617654800415
+     ],
+     "unnecessary_interventions_per_episode": 0.01,
+     "wrong_first_repair_share": 0.005,
+     "unresolved_share": 0.015,
+     "mean_time_to_right_mode": 22.75
+    },
+    "Scalar-conservative (Hybrid alarms)": {
+     "sla_post": 0.2927021086215973,
+     "sla_post_ci95": [
+      0.2871120572090149,
+      0.3003985583782196
+     ],
+     "unnecessary_interventions_per_episode": 0.01,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 13.805
+    },
+    "Scalar-aggressive (Hybrid alarms)": {
+     "sla_post": 0.950177013874054,
+     "sla_post_ci95": [
+      0.9487572312355042,
+      0.9515960216522217
+     ],
+     "unnecessary_interventions_per_episode": 0.01,
+     "wrong_first_repair_share": 0.99,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-conservative (CUSUM-T3 alarms)": {
+     "sla_post": 0.29545313119888306,
+     "sla_post_ci95": [
+      0.29342809319496155,
+      0.2974778711795807
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 18.135
+    },
+    "Scalar-aggressive (CUSUM-T3 alarms)": {
+     "sla_post": 0.9418666958808899,
+     "sla_post_ci95": [
+      0.9399851560592651,
+      0.9438073635101318
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 1.0,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Hybrid alarms + oracle diagnosis": {
+     "sla_post": 0.28829270601272583,
+     "sla_post_ci95": [
+      0.28603842854499817,
+      0.29062649607658386
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 13.955
+    },
+    "Static": {
+     "sla_post": 0.9134229421615601
+    },
+    "Full oracle (best mode on tuning)": {
+     "sla_post": 0.2669958174228668
+    }
+   }
+  },
+  "S1->S4": {
+   "1000": {
+    "Hybrid + diagnosis (learned mapping)": {
+     "sla_post": 0.42048540711402893,
+     "sla_post_ci95": [
+      0.4151787757873535,
+      0.4264928102493286
+     ],
+     "unnecessary_interventions_per_episode": 0.055,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.005,
+     "mean_time_to_right_mode": 4.895
+    },
+    "Hybrid + diagnosis (paper mapping)": {
+     "sla_post": 0.5033937692642212,
+     "sla_post_ci95": [
+      0.4944859445095062,
+      0.5122014880180359
+     ],
+     "unnecessary_interventions_per_episode": 0.055,
+     "wrong_first_repair_share": 0.95,
+     "unresolved_share": 0.955,
+     "mean_time_to_right_mode": 194.195
+    },
+    "Tri-track OR + diagnosis (learned mapping)": {
+     "sla_post": 0.4163750112056732,
+     "sla_post_ci95": [
+      0.4125741422176361,
+      0.4206812381744385
+     ],
+     "unnecessary_interventions_per_episode": 0.01,
+     "wrong_first_repair_share": 0.005,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 1.005
+    },
+    "MEWMA + diagnosis (learned mapping)": {
+     "sla_post": 0.42105624079704285,
+     "sla_post_ci95": [
+      0.415652334690094,
+      0.42702585458755493
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.015,
+     "mean_time_to_right_mode": 5.835
+    },
+    "Scalar-conservative (Hybrid alarms)": {
+     "sla_post": 0.4181416630744934,
+     "sla_post_ci95": [
+      0.41392695903778076,
+      0.42269688844680786
+     ],
+     "unnecessary_interventions_per_episode": 0.055,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 0.96
+    },
+    "Scalar-aggressive (Hybrid alarms)": {
+     "sla_post": 0.5044729113578796,
+     "sla_post_ci95": [
+      0.4956822991371155,
+      0.513181209564209
+     ],
+     "unnecessary_interventions_per_episode": 0.055,
+     "wrong_first_repair_share": 0.995,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-conservative (CUSUM-T3 alarms)": {
+     "sla_post": 0.42441773414611816,
+     "sla_post_ci95": [
+      0.4180401861667633,
+      0.43107885122299194
+     ],
+     "unnecessary_interventions_per_episode": 0.035,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 3.73
+    },
+    "Scalar-aggressive (CUSUM-T3 alarms)": {
+     "sla_post": 0.5108833312988281,
+     "sla_post_ci95": [
+      0.5011013746261597,
+      0.5198031663894653
+     ],
+     "unnecessary_interventions_per_episode": 0.035,
+     "wrong_first_repair_share": 0.97,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Hybrid alarms + oracle diagnosis": {
+     "sla_post": 0.41429686546325684,
+     "sla_post_ci95": [
+      0.4113105237483978,
+      0.4173297882080078
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 1.07
+    },
+    "Static": {
+     "sla_post": 0.7112281918525696
+    },
+    "Full oracle (best mode on tuning)": {
+     "sla_post": 0.41310209035873413
+    }
+   },
+   "10000": {
+    "Hybrid + diagnosis (learned mapping)": {
+     "sla_post": 0.4156354069709778,
+     "sla_post_ci95": [
+      0.4120282828807831,
+      0.41968026757240295
+     ],
+     "unnecessary_interventions_per_episode": 0.005,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.005,
+     "mean_time_to_right_mode": 2.295
+    },
+    "Hybrid + diagnosis (paper mapping)": {
+     "sla_post": 0.5029698014259338,
+     "sla_post_ci95": [
+      0.4942614436149597,
+      0.5116270184516907
+     ],
+     "unnecessary_interventions_per_episode": 0.005,
+     "wrong_first_repair_share": 0.995,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Tri-track OR + diagnosis (learned mapping)": {
+     "sla_post": 0.41485416889190674,
+     "sla_post_ci95": [
+      0.41183507442474365,
+      0.41790831089019775
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 1.615
+    },
+    "MEWMA + diagnosis (learned mapping)": {
+     "sla_post": 0.4156270921230316,
+     "sla_post_ci95": [
+      0.41202008724212646,
+      0.41968026757240295
+     ],
+     "unnecessary_interventions_per_episode": 0.005,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.005,
+     "mean_time_to_right_mode": 2.285
+    },
+    "Scalar-conservative (Hybrid alarms)": {
+     "sla_post": 0.41515105962753296,
+     "sla_post_ci95": [
+      0.41191738843917847,
+      0.41848239302635193
+     ],
+     "unnecessary_interventions_per_episode": 0.005,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 1.295
+    },
+    "Scalar-aggressive (Hybrid alarms)": {
+     "sla_post": 0.5027198195457458,
+     "sla_post_ci95": [
+      0.4940612018108368,
+      0.5113335251808167
+     ],
+     "unnecessary_interventions_per_episode": 0.005,
+     "wrong_first_repair_share": 1.0,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-conservative (CUSUM-T3 alarms)": {
+     "sla_post": 0.4207114279270172,
+     "sla_post_ci95": [
+      0.41772499680519104,
+      0.42377185821533203
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 6.455
+    },
+    "Scalar-aggressive (CUSUM-T3 alarms)": {
+     "sla_post": 0.5094625353813171,
+     "sla_post_ci95": [
+      0.5007575750350952,
+      0.5181265473365784
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 1.0,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Hybrid alarms + oracle diagnosis": {
+     "sla_post": 0.41450417041778564,
+     "sla_post_ci95": [
+      0.4114947021007538,
+      0.4175417721271515
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 1.305
+    },
+    "Static": {
+     "sla_post": 0.7112281918525696
+    },
+    "Full oracle (best mode on tuning)": {
+     "sla_post": 0.41310209035873413
+    }
+   }
+  },
+  "S1->S5": {
+   "1000": {
+    "Hybrid + diagnosis (learned mapping)": {
+     "sla_post": 0.04749166592955589,
+     "sla_post_ci95": [
+      0.043491121381521225,
+      0.05217638239264488
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.005,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 1.33
+    },
+    "Hybrid + diagnosis (paper mapping)": {
+     "sla_post": 0.04749166592955589,
+     "sla_post_ci95": [
+      0.043491121381521225,
+      0.05217638239264488
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.005,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 1.33
+    },
+    "Tri-track OR + diagnosis (learned mapping)": {
+     "sla_post": 0.04088958352804184,
+     "sla_post_ci95": [
+      0.03965513035655022,
+      0.04263864457607269
+     ],
+     "unnecessary_interventions_per_episode": 0.005,
+     "wrong_first_repair_share": 0.005,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 0.61
+    },
+    "MEWMA + diagnosis (learned mapping)": {
+     "sla_post": 0.06419999897480011,
+     "sla_post_ci95": [
+      0.058432687073946,
+      0.07074663788080215
+     ],
+     "unnecessary_interventions_per_episode": 0.09,
+     "wrong_first_repair_share": 0.025,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 8.64
+    },
+    "Scalar-conservative (Hybrid alarms)": {
+     "sla_post": 0.18314166367053986,
+     "sla_post_ci95": [
+      0.18227078020572662,
+      0.18400737643241882
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.98,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-aggressive (Hybrid alarms)": {
+     "sla_post": 0.04203229025006294,
+     "sla_post_ci95": [
+      0.041115522384643555,
+      0.043025050312280655
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 1.33
+    },
+    "Scalar-conservative (CUSUM-T3 alarms)": {
+     "sla_post": 0.18631978332996368,
+     "sla_post_ci95": [
+      0.18396618962287903,
+      0.1892583966255188
+     ],
+     "unnecessary_interventions_per_episode": 0.02,
+     "wrong_first_repair_share": 0.985,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-aggressive (CUSUM-T3 alarms)": {
+     "sla_post": 0.04767916724085808,
+     "sla_post_ci95": [
+      0.04373098909854889,
+      0.052721042186021805
+     ],
+     "unnecessary_interventions_per_episode": 0.02,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 3.01
+    },
+    "Hybrid alarms + oracle diagnosis": {
+     "sla_post": 0.04211562126874924,
+     "sla_post_ci95": [
+      0.04124164208769798,
+      0.043014608323574066
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 1.79
+    },
+    "Static": {
+     "sla_post": 0.352191686630249
+    },
+    "Full oracle (best mode on tuning)": {
+     "sla_post": 0.03927917033433914
+    }
+   },
+   "10000": {
+    "Hybrid + diagnosis (learned mapping)": {
+     "sla_post": 0.047328125685453415,
+     "sla_post_ci95": [
+      0.04366864264011383,
+      0.05210442841053009
+     ],
+     "unnecessary_interventions_per_episode": 0.015,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 2.83
+    },
+    "Hybrid + diagnosis (paper mapping)": {
+     "sla_post": 0.047328125685453415,
+     "sla_post_ci95": [
+      0.04366864264011383,
+      0.05210442841053009
+     ],
+     "unnecessary_interventions_per_episode": 0.015,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 2.83
+    },
+    "Tri-track OR + diagnosis (learned mapping)": {
+     "sla_post": 0.04208958521485329,
+     "sla_post_ci95": [
+      0.04128432273864746,
+      0.042921923100948334
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 1.755
+    },
+    "MEWMA + diagnosis (learned mapping)": {
+     "sla_post": 0.0850166603922844,
+     "sla_post_ci95": [
+      0.075407475233078,
+      0.09568314999341965
+     ],
+     "unnecessary_interventions_per_episode": 0.015,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.06,
+     "mean_time_to_right_mode": 28.345
+    },
+    "Scalar-conservative (Hybrid alarms)": {
+     "sla_post": 0.1842687427997589,
+     "sla_post_ci95": [
+      0.18339891731739044,
+      0.1851615160703659
+     ],
+     "unnecessary_interventions_per_episode": 0.015,
+     "wrong_first_repair_share": 1.0,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-aggressive (Hybrid alarms)": {
+     "sla_post": 0.04412395507097244,
+     "sla_post_ci95": [
+      0.043198879808187485,
+      0.04507099464535713
+     ],
+     "unnecessary_interventions_per_episode": 0.015,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 2.83
+    },
+    "Scalar-conservative (CUSUM-T3 alarms)": {
+     "sla_post": 0.2448187619447708,
+     "sla_post_ci95": [
+      0.23419028520584106,
+      0.2556442320346832
+     ],
+     "unnecessary_interventions_per_episode": 0.005,
+     "wrong_first_repair_share": 0.675,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-aggressive (CUSUM-T3 alarms)": {
+     "sla_post": 0.15525417029857635,
+     "sla_post_ci95": [
+      0.13589711487293243,
+      0.17488431930541992
+     ],
+     "unnecessary_interventions_per_episode": 0.005,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.32,
+     "mean_time_to_right_mode": 73.355
+    },
+    "Hybrid alarms + oracle diagnosis": {
+     "sla_post": 0.04382187873125076,
+     "sla_post_ci95": [
+      0.04301143437623978,
+      0.04464166611433029
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 2.875
+    },
+    "Static": {
+     "sla_post": 0.352191686630249
+    },
+    "Full oracle (best mode on tuning)": {
+     "sla_post": 0.03927917033433914
+    }
+   }
+  },
+  "S1->S6": {
+   "1000": {
+    "Hybrid + diagnosis (learned mapping)": {
+     "sla_post": 0.4302833080291748,
+     "sla_post_ci95": [
+      0.42618221044540405,
+      0.43540117144584656
+     ],
+     "unnecessary_interventions_per_episode": 0.04,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.02,
+     "mean_time_to_right_mode": 5.615
+    },
+    "Hybrid + diagnosis (paper mapping)": {
+     "sla_post": 0.6412603855133057,
+     "sla_post_ci95": [
+      0.6363271474838257,
+      0.6465582847595215
+     ],
+     "unnecessary_interventions_per_episode": 0.04,
+     "wrong_first_repair_share": 0.96,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Tri-track OR + diagnosis (learned mapping)": {
+     "sla_post": 0.4270000159740448,
+     "sla_post_ci95": [
+      0.42459237575531006,
+      0.4298649728298187
+     ],
+     "unnecessary_interventions_per_episode": 0.005,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.005,
+     "mean_time_to_right_mode": 2.76
+    },
+    "MEWMA + diagnosis (learned mapping)": {
+     "sla_post": 0.43118125200271606,
+     "sla_post_ci95": [
+      0.4268801212310791,
+      0.43651965260505676
+     ],
+     "unnecessary_interventions_per_episode": 0.055,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.025,
+     "mean_time_to_right_mode": 6.545
+    },
+    "Scalar-conservative (Hybrid alarms)": {
+     "sla_post": 0.42574164271354675,
+     "sla_post_ci95": [
+      0.4239513874053955,
+      0.4275531768798828
+     ],
+     "unnecessary_interventions_per_episode": 0.04,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 1.615
+    },
+    "Scalar-aggressive (Hybrid alarms)": {
+     "sla_post": 0.6412603855133057,
+     "sla_post_ci95": [
+      0.6363271474838257,
+      0.6465582847595215
+     ],
+     "unnecessary_interventions_per_episode": 0.04,
+     "wrong_first_repair_share": 0.96,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-conservative (CUSUM-T3 alarms)": {
+     "sla_post": 0.4325374960899353,
+     "sla_post_ci95": [
+      0.43072593212127686,
+      0.4343542158603668
+     ],
+     "unnecessary_interventions_per_episode": 0.01,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 5.835
+    },
+    "Scalar-aggressive (CUSUM-T3 alarms)": {
+     "sla_post": 0.6362718939781189,
+     "sla_post_ci95": [
+      0.6312458515167236,
+      0.6414531469345093
+     ],
+     "unnecessary_interventions_per_episode": 0.01,
+     "wrong_first_repair_share": 0.99,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Hybrid alarms + oracle diagnosis": {
+     "sla_post": 0.42610108852386475,
+     "sla_post_ci95": [
+      0.4242837727069855,
+      0.4279142916202545
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 1.825
+    },
+    "Static": {
+     "sla_post": 0.7627593874931335
+    },
+    "Full oracle (best mode on tuning)": {
+     "sla_post": 0.4236552119255066
+    }
+   },
+   "10000": {
+    "Hybrid + diagnosis (learned mapping)": {
+     "sla_post": 0.4270135462284088,
+     "sla_post_ci95": [
+      0.4251748025417328,
+      0.4288584589958191
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 2.435
+    },
+    "Hybrid + diagnosis (paper mapping)": {
+     "sla_post": 0.6402468681335449,
+     "sla_post_ci95": [
+      0.6352829933166504,
+      0.6454761624336243
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 1.0,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Tri-track OR + diagnosis (learned mapping)": {
+     "sla_post": 0.42785003781318665,
+     "sla_post_ci95": [
+      0.42598408460617065,
+      0.42974376678466797
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 2.965
+    },
+    "MEWMA + diagnosis (learned mapping)": {
+     "sla_post": 0.4270041584968567,
+     "sla_post_ci95": [
+      0.4251633882522583,
+      0.42884695529937744
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 2.43
+    },
+    "Scalar-conservative (Hybrid alarms)": {
+     "sla_post": 0.4270135462284088,
+     "sla_post_ci95": [
+      0.4251748025417328,
+      0.4288584589958191
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 2.435
+    },
+    "Scalar-aggressive (Hybrid alarms)": {
+     "sla_post": 0.6402468681335449,
+     "sla_post_ci95": [
+      0.6352829933166504,
+      0.6454761624336243
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 1.0,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-conservative (CUSUM-T3 alarms)": {
+     "sla_post": 0.4407406151294708,
+     "sla_post_ci95": [
+      0.4389592111110687,
+      0.4424974024295807
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 11.105
+    },
+    "Scalar-aggressive (CUSUM-T3 alarms)": {
+     "sla_post": 0.634905219078064,
+     "sla_post_ci95": [
+      0.629687488079071,
+      0.6402068138122559
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 1.0,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Hybrid alarms + oracle diagnosis": {
+     "sla_post": 0.4270135462284088,
+     "sla_post_ci95": [
+      0.4251748025417328,
+      0.4288584589958191
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 2.435
+    },
+    "Static": {
+     "sla_post": 0.7627593874931335
+    },
+    "Full oracle (best mode on tuning)": {
+     "sla_post": 0.4236552119255066
+    }
+   }
+  },
+  "S1->S7": {
+   "1000": {
+    "Hybrid + diagnosis (learned mapping)": {
+     "sla_post": 0.3822135031223297,
+     "sla_post_ci95": [
+      0.37303870916366577,
+      0.392799437046051
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.77,
+     "unresolved_share": 0.92,
+     "mean_time_to_right_mode": 185.545
+    },
+    "Hybrid + diagnosis (paper mapping)": {
+     "sla_post": 0.3822135031223297,
+     "sla_post_ci95": [
+      0.37303870916366577,
+      0.392799437046051
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.77,
+     "unresolved_share": 0.92,
+     "mean_time_to_right_mode": 185.545
+    },
+    "Tri-track OR + diagnosis (learned mapping)": {
+     "sla_post": 0.5470187664031982,
+     "sla_post_ci95": [
+      0.5444080829620361,
+      0.5497485995292664
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.005,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "MEWMA + diagnosis (learned mapping)": {
+     "sla_post": 0.3768312335014343,
+     "sla_post_ci95": [
+      0.36763641238212585,
+      0.38661301136016846
+     ],
+     "unnecessary_interventions_per_episode": 0.085,
+     "wrong_first_repair_share": 0.815,
+     "unresolved_share": 0.93,
+     "mean_time_to_right_mode": 186.92
+    },
+    "Scalar-conservative (Hybrid alarms)": {
+     "sla_post": 0.3548969030380249,
+     "sla_post_ci95": [
+      0.3453047573566437,
+      0.3663639724254608
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.12,
+     "mean_time_to_right_mode": 43.36
+    },
+    "Scalar-aggressive (Hybrid alarms)": {
+     "sla_post": 0.3847229480743408,
+     "sla_post_ci95": [
+      0.3758571445941925,
+      0.3951292634010315
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.845,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-conservative (CUSUM-T3 alarms)": {
+     "sla_post": 0.5355958342552185,
+     "sla_post_ci95": [
+      0.5282633304595947,
+      0.5419583916664124
+     ],
+     "unnecessary_interventions_per_episode": 0.025,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.93,
+     "mean_time_to_right_mode": 186.355
+    },
+    "Scalar-aggressive (CUSUM-T3 alarms)": {
+     "sla_post": 0.5388781428337097,
+     "sla_post_ci95": [
+      0.5332831144332886,
+      0.5437356233596802
+     ],
+     "unnecessary_interventions_per_episode": 0.025,
+     "wrong_first_repair_share": 0.045,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Hybrid alarms + oracle diagnosis": {
+     "sla_post": 0.35083961486816406,
+     "sla_post_ci95": [
+      0.3410065174102783,
+      0.3613392412662506
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.125,
+     "mean_time_to_right_mode": 46.04
+    },
+    "Static": {
+     "sla_post": 0.5478792190551758
+    },
+    "Full oracle (best mode on tuning)": {
+     "sla_post": 0.29332396388053894
+    }
+   },
+   "10000": {
+    "Hybrid + diagnosis (learned mapping)": {
+     "sla_post": 0.4710864722728729,
+     "sla_post_ci95": [
+      0.45857077836990356,
+      0.4834044575691223
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.435,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Hybrid + diagnosis (paper mapping)": {
+     "sla_post": 0.4710864722728729,
+     "sla_post_ci95": [
+      0.45857077836990356,
+      0.4834044575691223
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.435,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Tri-track OR + diagnosis (learned mapping)": {
+     "sla_post": 0.547879159450531,
+     "sla_post_ci95": [
+      0.5453267693519592,
+      0.5507329702377319
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "MEWMA + diagnosis (learned mapping)": {
+     "sla_post": 0.4700062572956085,
+     "sla_post_ci95": [
+      0.45735964179039,
+      0.48258790373802185
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.44,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-conservative (Hybrid alarms)": {
+     "sla_post": 0.45612189173698425,
+     "sla_post_ci95": [
+      0.4416092336177826,
+      0.4705321192741394
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.565,
+     "mean_time_to_right_mode": 128.505
+    },
+    "Scalar-aggressive (Hybrid alarms)": {
+     "sla_post": 0.4710864722728729,
+     "sla_post_ci95": [
+      0.45857077836990356,
+      0.4834044575691223
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.435,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-conservative (CUSUM-T3 alarms)": {
+     "sla_post": 0.547879159450531,
+     "sla_post_ci95": [
+      0.5453267693519592,
+      0.5507329702377319
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-aggressive (CUSUM-T3 alarms)": {
+     "sla_post": 0.547879159450531,
+     "sla_post_ci95": [
+      0.5453267693519592,
+      0.5507329702377319
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Hybrid alarms + oracle diagnosis": {
+     "sla_post": 0.45612189173698425,
+     "sla_post_ci95": [
+      0.4416092336177826,
+      0.4705321192741394
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.565,
+     "mean_time_to_right_mode": 128.505
+    },
+    "Static": {
+     "sla_post": 0.5478792190551758
+    },
+    "Full oracle (best mode on tuning)": {
+     "sla_post": 0.29332396388053894
+    }
+   }
+  },
+  "S1->S8": {
+   "1000": {
+    "Hybrid + diagnosis (learned mapping)": {
+     "sla_post": 0.9861448407173157,
+     "sla_post_ci95": [
+      0.9859468936920166,
+      0.9863625764846802
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.965,
+     "unresolved_share": 0.01,
+     "mean_time_to_right_mode": 5.115
+    },
+    "Hybrid + diagnosis (paper mapping)": {
+     "sla_post": 0.9861448407173157,
+     "sla_post_ci95": [
+      0.9859468936920166,
+      0.9863625764846802
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.965,
+     "unresolved_share": 0.01,
+     "mean_time_to_right_mode": 5.115
+    },
+    "Tri-track OR + diagnosis (learned mapping)": {
+     "sla_post": 0.9824510216712952,
+     "sla_post_ci95": [
+      0.9822281002998352,
+      0.9826905727386475
+     ],
+     "unnecessary_interventions_per_episode": 0.005,
+     "wrong_first_repair_share": 0.015,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 0.21
+    },
+    "MEWMA + diagnosis (learned mapping)": {
+     "sla_post": 0.9861520528793335,
+     "sla_post_ci95": [
+      0.985948920249939,
+      0.9863792061805725
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.97,
+     "unresolved_share": 0.015,
+     "mean_time_to_right_mode": 5.78
+    },
+    "Scalar-conservative (Hybrid alarms)": {
+     "sla_post": 0.9859458208084106,
+     "sla_post_ci95": [
+      0.9858042001724243,
+      0.9860989451408386
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.965,
+     "unresolved_share": 0.01,
+     "mean_time_to_right_mode": 5.115
+    },
+    "Scalar-aggressive (Hybrid alarms)": {
+     "sla_post": 0.9889062643051147,
+     "sla_post_ci95": [
+      0.9887062311172485,
+      0.989118754863739
+     ],
+     "unnecessary_interventions_per_episode": 0.075,
+     "wrong_first_repair_share": 0.965,
+     "unresolved_share": 0.01,
+     "mean_time_to_right_mode": 5.115
+    },
+    "Scalar-conservative (CUSUM-T3 alarms)": {
+     "sla_post": 0.9823875427246094,
+     "sla_post_ci95": [
+      0.9821782112121582,
+      0.9826177954673767
+     ],
+     "unnecessary_interventions_per_episode": 0.03,
+     "wrong_first_repair_share": 0.16,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 0.255
+    },
+    "Scalar-aggressive (CUSUM-T3 alarms)": {
+     "sla_post": 0.9824780821800232,
+     "sla_post_ci95": [
+      0.9822249412536621,
+      0.9827635288238525
+     ],
+     "unnecessary_interventions_per_episode": 0.03,
+     "wrong_first_repair_share": 0.16,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 0.255
+    },
+    "Hybrid alarms + oracle diagnosis": {
+     "sla_post": 0.9823415875434875,
+     "sla_post_ci95": [
+      0.9821458458900452,
+      0.9825552105903625
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 0.0
+    },
+    "Static": {
+     "sla_post": 0.9823415875434875
+    },
+    "Full oracle (best mode on tuning)": {
+     "sla_post": 0.9823415875434875
+    }
+   },
+   "10000": {
+    "Hybrid + diagnosis (learned mapping)": {
+     "sla_post": 0.9824583530426025,
+     "sla_post_ci95": [
+      0.98222815990448,
+      0.9827114939689636
+     ],
+     "unnecessary_interventions_per_episode": 0.01,
+     "wrong_first_repair_share": 0.015,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 0.22
+    },
+    "Hybrid + diagnosis (paper mapping)": {
+     "sla_post": 0.9860135912895203,
+     "sla_post_ci95": [
+      0.9858646392822266,
+      0.9861833453178406
+     ],
+     "unnecessary_interventions_per_episode": 0.01,
+     "wrong_first_repair_share": 0.995,
+     "unresolved_share": 0.005,
+     "mean_time_to_right_mode": 1.22
+    },
+    "Tri-track OR + diagnosis (learned mapping)": {
+     "sla_post": 0.982422947883606,
+     "sla_post_ci95": [
+      0.98219895362854,
+      0.9826605319976807
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.015,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 0.0
+    },
+    "MEWMA + diagnosis (learned mapping)": {
+     "sla_post": 0.9824135303497314,
+     "sla_post_ci95": [
+      0.982201099395752,
+      0.9826396107673645
+     ],
+     "unnecessary_interventions_per_episode": 0.01,
+     "wrong_first_repair_share": 0.015,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 0.22
+    },
+    "Scalar-conservative (Hybrid alarms)": {
+     "sla_post": 0.9859676957130432,
+     "sla_post_ci95": [
+      0.9858229160308838,
+      0.9861250519752502
+     ],
+     "unnecessary_interventions_per_episode": 0.01,
+     "wrong_first_repair_share": 0.995,
+     "unresolved_share": 0.005,
+     "mean_time_to_right_mode": 1.22
+    },
+    "Scalar-aggressive (Hybrid alarms)": {
+     "sla_post": 0.9887717962265015,
+     "sla_post_ci95": [
+      0.9885905385017395,
+      0.988967776298523
+     ],
+     "unnecessary_interventions_per_episode": 0.01,
+     "wrong_first_repair_share": 0.995,
+     "unresolved_share": 0.005,
+     "mean_time_to_right_mode": 1.22
+    },
+    "Scalar-conservative (CUSUM-T3 alarms)": {
+     "sla_post": 0.9823415875434875,
+     "sla_post_ci95": [
+      0.9821458458900452,
+      0.9825552105903625
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.01,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 0.0
+    },
+    "Scalar-aggressive (CUSUM-T3 alarms)": {
+     "sla_post": 0.9823415875434875,
+     "sla_post_ci95": [
+      0.9821458458900452,
+      0.9825552105903625
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.01,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 0.0
+    },
+    "Hybrid alarms + oracle diagnosis": {
+     "sla_post": 0.9823415875434875,
+     "sla_post_ci95": [
+      0.9821458458900452,
+      0.9825552105903625
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 0.0
+    },
+    "Static": {
+     "sla_post": 0.9823415875434875
+    },
+    "Full oracle (best mode on tuning)": {
+     "sla_post": 0.9823415875434875
+    }
+   }
+  },
+  "S2->S3": {
+   "1000": {
+    "Hybrid + diagnosis (learned mapping)": {
+     "sla_post": 0.3928895592689514,
+     "sla_post_ci95": [
+      0.3661441206932068,
+      0.42291417717933655
+     ],
+     "unnecessary_interventions_per_episode": 0.255,
+     "wrong_first_repair_share": 0.01,
+     "unresolved_share": 0.035,
+     "mean_time_to_right_mode": 15.875
+    },
+    "Hybrid + diagnosis (paper mapping)": {
+     "sla_post": 0.459863543510437,
+     "sla_post_ci95": [
+      0.42393699288368225,
+      0.4989212453365326
+     ],
+     "unnecessary_interventions_per_episode": 0.095,
+     "wrong_first_repair_share": 0.09,
+     "unresolved_share": 0.175,
+     "mean_time_to_right_mode": 44.155
+    },
+    "Tri-track OR + diagnosis (learned mapping)": {
+     "sla_post": 0.32460418343544006,
+     "sla_post_ci95": [
+      0.3219870924949646,
+      0.3273376524448395
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 13.91
+    },
+    "MEWMA + diagnosis (learned mapping)": {
+     "sla_post": 0.40706250071525574,
+     "sla_post_ci95": [
+      0.37749597430229187,
+      0.4381552040576935
+     ],
+     "unnecessary_interventions_per_episode": 0.295,
+     "wrong_first_repair_share": 0.005,
+     "unresolved_share": 0.045,
+     "mean_time_to_right_mode": 17.275
+    },
+    "Scalar-conservative (Hybrid alarms)": {
+     "sla_post": 0.38130831718444824,
+     "sla_post_ci95": [
+      0.35732850432395935,
+      0.40723130106925964
+     ],
+     "unnecessary_interventions_per_episode": 0.315,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 8.675
+    },
+    "Scalar-aggressive (Hybrid alarms)": {
+     "sla_post": 0.988211452960968,
+     "sla_post_ci95": [
+      0.9874417185783386,
+      0.9890104532241821
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.87,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-conservative (CUSUM-T3 alarms)": {
+     "sla_post": 0.32037603855133057,
+     "sla_post_ci95": [
+      0.31757497787475586,
+      0.3233199417591095
+     ],
+     "unnecessary_interventions_per_episode": 0.035,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 12.48
+    },
+    "Scalar-aggressive (CUSUM-T3 alarms)": {
+     "sla_post": 0.988211452960968,
+     "sla_post_ci95": [
+      0.9874417185783386,
+      0.9890104532241821
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 1.0,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Hybrid alarms + oracle diagnosis": {
+     "sla_post": 0.31708019971847534,
+     "sla_post_ci95": [
+      0.3141475021839142,
+      0.31997236609458923
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 11.545
+    },
+    "Static": {
+     "sla_post": 0.988211452960968
+    },
+    "Full oracle (best mode on tuning)": {
+     "sla_post": 0.28103020787239075
+    }
+   },
+   "10000": {
+    "Hybrid + diagnosis (learned mapping)": {
+     "sla_post": 0.32972395420074463,
+     "sla_post_ci95": [
+      0.3232946991920471,
+      0.3383554220199585
+     ],
+     "unnecessary_interventions_per_episode": 0.05,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 13.61
+    },
+    "Hybrid + diagnosis (paper mapping)": {
+     "sla_post": 0.42863646149635315,
+     "sla_post_ci95": [
+      0.3964111804962158,
+      0.46329620480537415
+     ],
+     "unnecessary_interventions_per_episode": 0.01,
+     "wrong_first_repair_share": 0.145,
+     "unresolved_share": 0.15,
+     "mean_time_to_right_mode": 42.06
+    },
+    "Tri-track OR + diagnosis (learned mapping)": {
+     "sla_post": 0.3634020686149597,
+     "sla_post_ci95": [
+      0.34701913595199585,
+      0.38124698400497437
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.04,
+     "mean_time_to_right_mode": 24.8
+    },
+    "MEWMA + diagnosis (learned mapping)": {
+     "sla_post": 0.3350822925567627,
+     "sla_post_ci95": [
+      0.32591313123703003,
+      0.3470868170261383
+     ],
+     "unnecessary_interventions_per_episode": 0.065,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.005,
+     "mean_time_to_right_mode": 14.145
+    },
+    "Scalar-conservative (Hybrid alarms)": {
+     "sla_post": 0.32972395420074463,
+     "sla_post_ci95": [
+      0.3232946991920471,
+      0.3383554220199585
+     ],
+     "unnecessary_interventions_per_episode": 0.06,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 13.61
+    },
+    "Scalar-aggressive (Hybrid alarms)": {
+     "sla_post": 0.988211452960968,
+     "sla_post_ci95": [
+      0.9874417185783386,
+      0.9890104532241821
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.99,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Scalar-conservative (CUSUM-T3 alarms)": {
+     "sla_post": 0.33545416593551636,
+     "sla_post_ci95": [
+      0.3299849331378937,
+      0.3435969948768616
+     ],
+     "unnecessary_interventions_per_episode": 0.01,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.005,
+     "mean_time_to_right_mode": 16.91
+    },
+    "Scalar-aggressive (CUSUM-T3 alarms)": {
+     "sla_post": 0.988211452960968,
+     "sla_post_ci95": [
+      0.9874417185783386,
+      0.9890104532241821
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.995,
+     "unresolved_share": 1.0,
+     "mean_time_to_right_mode": 200.0
+    },
+    "Hybrid alarms + oracle diagnosis": {
+     "sla_post": 0.32550209760665894,
+     "sla_post_ci95": [
+      0.3229023814201355,
+      0.32811906933784485
+     ],
+     "unnecessary_interventions_per_episode": 0.0,
+     "wrong_first_repair_share": 0.0,
+     "unresolved_share": 0.0,
+     "mean_time_to_right_mode": 14.12
+    },
+    "Static": {
+     "sla_post": 0.988211452960968
+    },
+    "Full oracle (best mode on tuning)": {
+     "sla_post": 0.28103020787239075
+    }
+   }
+  }
+ },
+ "loop_tests": {
+  "1000": {
+   "strongest_scalar": "Scalar-conservative (Hybrid alarms)",
+   "mean_over_transitions": {
+    "Hybrid + diagnosis (learned mapping)": 0.4158751368522644,
+    "Hybrid + diagnosis (paper mapping)": 0.4565562605857849,
+    "Tri-track OR + diagnosis (learned mapping)": 0.4207553565502167,
+    "MEWMA + diagnosis (learned mapping)": 0.4204231798648834,
+    "Scalar-conservative (Hybrid alarms)": 0.4254312515258789,
+    "Scalar-aggressive (Hybrid alarms)": 0.602526068687439,
+    "Scalar-conservative (CUSUM-T3 alarms)": 0.44054102897644043,
+    "Scalar-aggressive (CUSUM-T3 alarms)": 0.6227147579193115,
+    "Hybrid alarms + oracle diagnosis": 0.39077645540237427
+   },
+   "per_transition": {
+    "S1->S2": {
+     "mean_diff": -0.00023124992731027305,
+     "ci95": [
+      -0.0012729167938232422,
+      0.0006346876034513116
+     ],
+     "p_raw": 0.7531523704528809,
+     "p_holm": 0.7531523704528809
+    },
+    "S1->S3": {
+     "mean_diff": 0.013450001366436481,
+     "ci95": [
+      0.006200781557708979,
+      0.021212242543697357
+     ],
+     "p_raw": 0.0009815394878387451,
+     "p_holm": 0.005889236927032471
+    },
+    "S1->S4": {
+     "mean_diff": 0.002343750325962901,
+     "ci95": [
+      0.0006040891748853028,
+      0.004782812669873238
+     ],
+     "p_raw": 0.011718682944774628,
+     "p_holm": 0.03515604883432388
+    },
+    "S1->S5": {
+     "mean_diff": -0.13565000891685486,
+     "ci95": [
+      -0.13941988348960876,
+      -0.13121534883975983
+     ],
+     "p_raw": 1.824978627291862e-34,
+     "p_holm": 1.4599829018334896e-33
+    },
+    "S1->S6": {
+     "mean_diff": 0.004541666712611914,
+     "ci95": [
+      0.0010124999098479748,
+      0.009264609776437283
+     ],
+     "p_raw": 0.06788916885852814,
+     "p_holm": 0.13577833771705627
+    },
+    "S1->S7": {
+     "mean_diff": 0.027316665276885033,
+     "ci95": [
+      0.024653907865285873,
+      0.03019273281097412
+     ],
+     "p_raw": 8.206034205259838e-29,
+     "p_holm": 5.744223943681887e-28
+    },
+    "S1->S8": {
+     "mean_diff": 0.0001989588199649006,
+     "ci95": [
+      8.541702845832333e-05,
+      0.00034062567283399403
+     ],
+     "p_raw": 0.005005075596272945,
+     "p_holm": 0.025025377981364727
+    },
+    "S2->S3": {
+     "mean_diff": 0.01158124953508377,
+     "ci95": [
+      0.0027662490028887987,
+      0.023361172527074814
+     ],
+     "p_raw": 0.00506203155964613,
+     "p_holm": 0.025025377981364727
+    }
+   }
+  },
+  "10000": {
+   "strongest_scalar": "Scalar-conservative (Hybrid alarms)",
+   "mean_over_transitions": {
+    "Hybrid + diagnosis (learned mapping)": 0.41512149572372437,
+    "Hybrid + diagnosis (paper mapping)": 0.46099036931991577,
+    "Tri-track OR + diagnosis (learned mapping)": 0.4263407588005066,
+    "MEWMA + diagnosis (learned mapping)": 0.4215816259384155,
+    "Scalar-conservative (Hybrid alarms)": 0.4298730790615082,
+    "Scalar-aggressive (Hybrid alarms)": 0.6122519373893738,
+    "Scalar-conservative (CUSUM-T3 alarms)": 0.4532840847969055,
+    "Scalar-aggressive (CUSUM-T3 alarms)": 0.635951817035675,
+    "Hybrid alarms + oracle diagnosis": 0.40628930926322937
+   },
+   "per_transition": {
+    "S1->S2": {
+     "mean_diff": 0.0009781253756955266,
+     "ci95": [
+      -0.0009781243279576302,
+      0.0039125001057982445
+     ],
+     "p_raw": 0.6547208428382874,
+     "p_holm": 0.6547208428382874
+    },
+    "S1->S3": {
+     "mean_diff": 0.006010416895151138,
+     "ci95": [
+      0.0,
+      0.014446876011788845
+     ],
+     "p_raw": 0.1088094487786293,
+     "p_holm": 0.3264283463358879
+    },
+    "S1->S4": {
+     "mean_diff": 0.00048437505029141903,
+     "ci95": [
+      0.0,
+      0.001453125150874257
+     ],
+     "p_raw": 0.31731051206588745,
+     "p_holm": 0.6346210241317749
+    },
+    "S1->S5": {
+     "mean_diff": -0.1369406282901764,
+     "ci95": [
+      -0.14043653011322021,
+      -0.13230805099010468
+     ],
+     "p_raw": 1.593507144431275e-34,
+     "p_holm": 9.56104286658765e-34
+    },
+    "S1->S6": {
+     "mean_diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p_raw": null,
+     "p_holm": null
+    },
+    "S1->S7": {
+     "mean_diff": 0.014964583329856396,
+     "ci95": [
+      0.012154843658208847,
+      0.01794585771858692
+     ],
+     "p_raw": 5.454480839942684e-16,
+     "p_holm": 2.1817923359770735e-15
+    },
+    "S1->S8": {
+     "mean_diff": -0.003509378060698509,
+     "ci95": [
+      -0.0036833337508141994,
+      -0.0033270835410803556
+     ],
+     "p_raw": 5.7815639047118164e-33,
+     "p_holm": 2.890781952355908e-32
+    },
+    "S2->S3": {
+     "mean_diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p_raw": null,
+     "p_holm": null
+    }
+   }
+  }
+ }
+}

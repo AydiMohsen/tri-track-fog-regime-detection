@@ -1,0 +1,7 @@
+# Exact versions used for the reported revision runs (Python 3.13.18, CPU only)
+numpy==2.5.3
+scipy==1.18.1
+gudhi==3.13.0
+torch==2.16.0
+pandas==3.0.5
+matplotlib==3.11.2

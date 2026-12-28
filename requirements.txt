@@ -3,3 +3,4 @@ scipy>=1.10
 torch>=2.0
 matplotlib>=3.7
 gudhi>=3.8
+pandas>=2.0

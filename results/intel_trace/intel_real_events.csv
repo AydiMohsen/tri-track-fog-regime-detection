@@ -1,0 +1,106 @@
+mote,step,time,event,rule
+2,241,2004-02-28T08:02:17,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+20,452,2004-02-28T15:04:47,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+15,2389,2004-03-02T07:39:29,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+5,3397,2004-03-03T17:10:56,mote_loss,last report + timeout
+15,3511,2004-03-03T20:58:57,mote_loss,last report + timeout
+8,5737,2004-03-06T23:15:40,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+18,7185,2004-03-08T23:30:04,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+50,9195,2004-03-11T18:27:40,mote_loss,last report + timeout
+8,11338,2004-03-14T17:53:01,mote_loss,last report + timeout
+20,11607,2004-03-15T02:51:37,mote_loss,last report + timeout
+18,12003,2004-03-15T16:02:37,mote_loss,last report + timeout
+17,12647,2004-03-16T13:35:58,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+16,12680,2004-03-16T14:41:44,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+4,12722,2004-03-16T16:04:09,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+39,12797,2004-03-16T18:34:17,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+19,14419,2004-03-19T00:38:30,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+35,14444,2004-03-19T01:28:18,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+38,14458,2004-03-19T01:56:23,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+43,14801,2004-03-19T13:22:51,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+6,14847,2004-03-19T14:55:18,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+26,15451,2004-03-20T11:03:22,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+32,15779,2004-03-20T21:59:22,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+17,15913,2004-03-21T02:22:24,mote_loss,last report + timeout
+46,16029,2004-03-21T06:19:26,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+13,16106,2004-03-21T08:53:58,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+21,16126,2004-03-21T09:32:32,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+16,16408,2004-03-21T18:52:30,mote_loss,last report + timeout
+24,16546,2004-03-21T23:32:25,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+51,16674,2004-03-22T03:49:34,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+37,16699,2004-03-22T04:38:38,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+23,16768,2004-03-22T06:56:57,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+34,16768,2004-03-22T06:57:10,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+27,16882,2004-03-22T10:44:57,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+10,17140,2004-03-22T19:21:00,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+42,17151,2004-03-22T19:43:13,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+11,17177,2004-03-22T20:35:57,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+54,17197,2004-03-22T21:15:32,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+33,17331,2004-03-23T01:42:28,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+49,17450,2004-03-23T05:41:35,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+30,17452,2004-03-23T05:45:59,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+14,17456,2004-03-23T05:53:35,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+7,17513,2004-03-23T07:47:35,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+52,17518,2004-03-23T07:56:07,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+1,17605,2004-03-23T10:51:15,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+12,17894,2004-03-23T20:28:02,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+40,17920,2004-03-23T21:21:25,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+25,17956,2004-03-23T22:32:19,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+22,17965,2004-03-23T22:51:31,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+31,17989,2004-03-23T23:39:01,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+36,18047,2004-03-24T01:34:43,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+45,18126,2004-03-24T04:13:02,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+53,18168,2004-03-24T05:37:09,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+45,18180,2004-03-24T05:57:47,mote_loss,last report + timeout
+41,18575,2004-03-24T19:10:32,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+3,18597,2004-03-24T19:55:03,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+44,18613,2004-03-24T20:27:04,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+47,18642,2004-03-24T21:25:46,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+48,18764,2004-03-25T01:28:37,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+29,18818,2004-03-25T03:16:04,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+9,19010,2004-03-25T09:41:34,sensor_failure_onset,temperature > 60 C or humidity outside 0-100 %
+19,19065,2004-03-25T11:27:05,mote_loss,last report + timeout
+35,19553,2004-03-26T03:43:06,mote_loss,last report + timeout
+32,21755,2004-03-29T05:06:44,mote_loss,last report + timeout
+12,21795,2004-03-29T06:27:51,mote_loss,last report + timeout
+6,22114,2004-03-29T17:05:41,mote_loss,last report + timeout
+21,22523,2004-03-30T06:43:44,mote_loss,last report + timeout
+4,22559,2004-03-30T07:55:43,mote_loss,last report + timeout
+22,22598,2004-03-30T09:13:44,mote_loss,last report + timeout
+28,22975,2004-03-30T21:46:45,mote_loss,last report + timeout
+46,22987,2004-03-30T22:11:24,mote_loss,last report + timeout
+31,23041,2004-03-30T23:58:45,mote_loss,last report + timeout
+13,23055,2004-03-31T00:26:15,mote_loss,last report + timeout
+51,23117,2004-03-31T02:31:51,mote_loss,last report + timeout
+3,23140,2004-03-31T03:17:46,mote_loss,last report + timeout
+11,23187,2004-03-31T04:51:15,mote_loss,last report + timeout
+1,23191,2004-03-31T04:59:46,mote_loss,last report + timeout
+27,23199,2004-03-31T05:14:15,mote_loss,last report + timeout
+14,23224,2004-03-31T06:05:34,mote_loss,last report + timeout
+53,23253,2004-03-31T07:02:45,mote_loss,last report + timeout
+54,23382,2004-03-31T11:20:28,mote_loss,last report + timeout
+33,23803,2004-04-01T01:22:17,mote_loss,last report + timeout
+52,23878,2004-04-01T03:52:59,mote_loss,last report + timeout
+2,23899,2004-04-01T04:34:48,mote_loss,last report + timeout
+49,24089,2004-04-01T10:54:10,mote_loss,last report + timeout
+43,24336,2004-04-01T19:08:50,mote_loss,last report + timeout
+26,24430,2004-04-01T22:16:49,mote_loss,last report + timeout
+42,24455,2004-04-01T23:07:21,mote_loss,last report + timeout
+44,24457,2004-04-01T23:11:49,mote_loss,last report + timeout
+40,24459,2004-04-01T23:14:50,mote_loss,last report + timeout
+30,24460,2004-04-01T23:16:20,mote_loss,last report + timeout
+38,24460,2004-04-01T23:17:05,mote_loss,last report + timeout
+47,24461,2004-04-01T23:18:51,mote_loss,last report + timeout
+41,24462,2004-04-01T23:20:22,mote_loss,last report + timeout
+48,24462,2004-04-01T23:20:51,mote_loss,last report + timeout
+29,24463,2004-04-01T23:22:04,mote_loss,last report + timeout
+39,24470,2004-04-01T23:36:51,mote_loss,last report + timeout
+37,24477,2004-04-01T23:51:50,mote_loss,last report + timeout
+9,24478,2004-04-01T23:52:19,mote_loss,last report + timeout
+36,24478,2004-04-01T23:52:19,mote_loss,last report + timeout
+7,24479,2004-04-01T23:54:27,mote_loss,last report + timeout
+10,24479,2004-04-01T23:54:20,mote_loss,last report + timeout
+25,24540,2004-04-02T01:57:51,mote_loss,last report + timeout
+24,24551,2004-04-02T02:18:28,mote_loss,last report + timeout
+23,24948,2004-04-02T15:32:49,mote_loss,last report + timeout
+34,25707,2004-04-03T16:51:34,mote_loss,last report + timeout
